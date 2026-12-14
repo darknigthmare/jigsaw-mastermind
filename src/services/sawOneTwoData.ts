@@ -13,7 +13,7 @@ const dates = { createdAt: recordedAt, updatedAt: recordedAt };
  */
 
 const fidelity = (film: string, situation: string, played: string) =>
-  `Référence documentaire : ${film}, ${situation}. Lecture jouée : ${played}. Non reproduits : le geste, la blessure, le matériel et la procédure — la salle se lit, elle ne s’exécute pas.`;
+  `Référence documentaire : ${film}, ${situation}. Lecture jouée : ${played}. Non reproduits : le geste, la blessure et la procédure. Les accessoires du dossier visuel sont examinés séparément ; leur présence ne certifie pas la fidélité au film.`;
 
 export const SAW_ONE_TWO_TEST_IDS = [
   'test-s1-bathroom', 'test-s1-bear-trap', 'test-s1-razor-wire', 'test-s1-flammable-jelly',
@@ -45,7 +45,7 @@ export const SAW_ONE_TWO_TESTS: SymbolicTest[] = [
   {
     id: 'test-s1-bear-trap', campaignId: 'camp-saw-i', characterId: 'canon-amanda-young',
     title: '02 — Le masque', moralTheme: 'La survie qui ne regarde pas derrière',
-    openingTape: 'Amanda. Tu as survécu en laissant les autres décider à ta place. La chambre scellée contient un banc, un magnétophone et une console à deux arbres. Les index des arbres doivent totaliser exactement quinze pour libérer le verrou. Trouve l’alignement, puis décide si le dégagement reste visible après ton passage. Le masque n’est pas dans la salle : seule la serrure l’est.',
+    openingTape: 'Amanda. Tu as survécu en laissant les autres décider à ta place. La chambre scellée contient un banc, un magnétophone et une console à deux arbres. Les index des arbres doivent totaliser exactement quinze pour libérer le verrou. Trouve l’alignement, puis décide si le dégagement reste visible après ton passage. Le masque se consulte dans le dossier visuel ; la console de cette salle porte sur la serrure.',
     rules: 'Faites tourner les deux arbres pour obtenir un total de 15, puis choisissez ce que vous laissez derrière vous.',
     puzzleType: 'maze',
     puzzleData: { question: 'Alignez les deux arbres pour que leurs index totalisent exactement 15 :', correctAnswer: '15' },

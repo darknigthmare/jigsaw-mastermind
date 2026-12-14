@@ -2,6 +2,7 @@ import { useId, useState } from 'react';
 import { ArrowDown, Check, Eye, FileText, MapPin, ScanSearch } from 'lucide-react';
 import type { Campaign, SymbolicTest } from '../../types';
 import { TheatreWorkspace } from './TheatreWorkspace';
+import { FilmAssetInspector } from './FilmAssetInspector';
 import { getTheatreWorkspaceFamily } from './theatreWorkspaceData';
 import './TheatreScene.css';
 
@@ -1179,6 +1180,8 @@ export function TheatreScene({ campaign, tests, currentTestIndex, completedTestI
           </div>
         </div>
       )}
+
+      {currentTest && <FilmAssetInspector testId={currentTest.id} />}
 
       {currentTest?.sourceNote && (
         <aside className="theatre-scene__fidelity" aria-label={french ? 'Fiche de fidélité' : 'Fidelity note'}>

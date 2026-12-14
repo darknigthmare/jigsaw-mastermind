@@ -109,6 +109,29 @@ const CONTENT_UPGRADES: ContentUpgrade[] = [
   } },
 ];
 
+const FILM_ASSET_COPY_UPGRADE_ID = 'saw-one-two-film-asset-copy-v1';
+const LEGACY_AMANDA_OPENING_TAPE = 'Amanda. Tu as survécu en laissant les autres décider à ta place. La chambre scellée contient un banc, un magnétophone et une console à deux arbres. Les index des arbres doivent totaliser exactement quinze pour libérer le verrou. Trouve l’alignement, puis décide si le dégagement reste visible après ton passage. Le masque n’est pas dans la salle : seule la serrure l’est.';
+
+// Freeze the complete previously shipped notes. Comparing only their common
+// ending would overwrite a player's edits to the reference or played scene.
+const legacyFilmFidelity = (film: string, situation: string, played: string) =>
+  `Référence documentaire : ${film}, ${situation}. Lecture jouée : ${played}. Non reproduits : le geste, la blessure, le matériel et la procédure — la salle se lit, elle ne s’exécute pas.`;
+const LEGACY_FILM_ASSET_SOURCE_NOTES: Record<string, string> = {
+  'test-s1-bathroom': legacyFilmFidelity('Saw (2004)', 'la salle carrelée et la clé dissimulée', 'le registre d’entretien, la dalle et le partage de la clé'),
+  'test-s1-bear-trap': legacyFilmFidelity('Saw (2004)', 'la chambre du masque et le compte à rebours', 'les deux arbres, le total de 15 et la combinaison laissée visible'),
+  'test-s1-razor-wire': legacyFilmFidelity('Saw (2004)', 'le passage grillagé et le clavier de sortie', 'le registre de fermeture, la date et la signalisation de la sortie'),
+  'test-s1-flammable-jelly': legacyFilmFidelity('Saw (2004)', 'la chambre chaude et le thermostat', 'la montée en température, le seuil de coupure et le registre'),
+  'test-s1-drill-chair': legacyFilmFidelity('Saw (2004)', 'l’atelier et la presse', 'le régime moteur, le rapport de courroie et la plaque de vitesse'),
+  'test-s1-shotgun-hallway': legacyFilmFidelity('Saw (2004)', 'le couloir aux portes numérotées', 'la grille des portes, les condamnations et le tableau de service'),
+  'test-s1-zep-hostage': legacyFilmFidelity('Saw (2004)', 'l’appartement et l’appel qui donne un ordre', 'les trois transcriptions, la durée, l’heure et la réserve'),
+  'test-s2-death-mask': legacyFilmFidelity('Saw II (2005)', 'l’entrée scellée de la maison', 'le registre d’intake, la date et le compte qui ouvre le verrou'),
+  'test-s2-needle-pit': legacyFilmFidelity('Saw II (2005)', 'la réserve et la recherche de la clé', 'les trois bacs, la clé de service et le bordereau de stérilisation'),
+  'test-s2-razor-box': legacyFilmFidelity('Saw II (2005)', 'la boîte métallique et la salle de bain', 'les huit cellules, la tension totale et l’étiquette de série'),
+  'test-s2-furnace': legacyFilmFidelity('Saw II (2005)', 'la chaufferie', 'le cadran, la courbe et les quatorze paliers'),
+  'test-s2-shotgun-peephole': legacyFilmFidelity('Saw II (2005)', 'le palier et la porte à œilleton', 'le plan de service, les portes condamnées et la porte C-3'),
+  'test-s2-gas-house': legacyFilmFidelity('Saw II (2005)', 'la maison au gaz', 'le volume du salon, le débit d’extraction et le registre de ventilation'),
+};
+
 /** Public packs delivered additively. Each pack is installed once by ID, so an
  * existing library receives it without losing edits or deliberate deletions. */
 const CONTENT_PACKS = [
@@ -151,6 +174,24 @@ function applyContentUpgrades(): void {
       return replacement;
     });
     applied.push(upgrade.id);
+  }
+  if (upgraded && !applied.includes(FILM_ASSET_COPY_UPGRADE_ID)) {
+    const currentCopy = new Map(SAW_ONE_TWO_TESTS.map(test => [test.id, test]));
+    upgraded = upgraded.map(test => {
+      const current = currentCopy.get(test.id);
+      const legacySourceNote = LEGACY_FILM_ASSET_SOURCE_NOTES[test.id];
+      if (!current || !legacySourceNote || test.title !== current.title) return test;
+      const openingTape = test.id === 'test-s1-bear-trap' && test.openingTape === LEGACY_AMANDA_OPENING_TAPE
+        ? current.openingTape : test.openingTape;
+      const sourceNote = test.sourceNote === legacySourceNote
+        ? current.sourceNote : test.sourceNote;
+      if (openingTape === test.openingTape && sourceNote === test.sourceNote) return test;
+      changed = true;
+      // Only these two untouched fields change. Retain all other saved fields,
+      // including custom choices, timings, rules and creation/update dates.
+      return { ...test, openingTape, sourceNote };
+    });
+    applied.push(FILM_ASSET_COPY_UPGRADE_ID);
   }
   if (changed && upgraded) localStorage.setItem(KEYS.TESTS, JSON.stringify(upgraded));
   if (applied.length) localStorage.setItem(CONTENT_UPGRADES_KEY, JSON.stringify(applied));

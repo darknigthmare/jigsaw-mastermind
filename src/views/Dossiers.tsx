@@ -2,7 +2,29 @@ import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
 import type { CharacterProfile } from '../types';
 import { CRTPanel } from '../components/common/CRTPanel';
-import { Trash2, Edit, UserPlus } from 'lucide-react';
+import { getCharacterPortrait } from '../data/filmAssets';
+import type { FilmAsset } from '../types/filmAssets';
+import { Trash2, Edit, UserPlus, UserRound } from 'lucide-react';
+import './Dossiers.css';
+
+function CharacterPortrait({ asset, name }: { asset: FilmAsset; name: string }) {
+  const [unavailable, setUnavailable] = useState(false);
+
+  return (
+    <div className="dossier-portrait">
+      {unavailable ? (
+        <div className="dossier-portrait__fallback" role="img" aria-label={`Portrait de ${name} indisponible`}>
+          <UserRound size={44} aria-hidden="true" />
+          <span>Portrait indisponible</span>
+        </div>
+      ) : (
+        <img src={`${import.meta.env.BASE_URL}${asset.src.replace(/^\/+/, '')}`}
+          alt={`Portrait de ${name} dans Saw (2004)`} width={asset.width} height={asset.height}
+          loading="lazy" decoding="async" onError={() => setUnavailable(true)} />
+      )}
+    </div>
+  );
+}
 
 export const Dossiers: React.FC = () => {
   const {
@@ -290,12 +312,16 @@ export const Dossiers: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {characters.map((char) => {
               const isCanon = char.canonStatus === 'canon';
+              // Only explicit dossier identifiers resolve a portrait. Names and
+              // campaign/test assignments are not reliable character identities.
+              const portrait = isCanon ? getCharacterPortrait(char.id) : undefined;
               return (
                 <div
                   key={char.id}
                   className="bg-terminal-metal border border-terminal-metal-light p-5 rounded flex flex-col justify-between hover:border-terminal-green/20 transition-all gap-4"
                 >
                   <div className="flex flex-col gap-3">
+                    {portrait && <CharacterPortrait key={`${char.id}:${portrait.id}:${portrait.src}`} asset={portrait} name={char.name} />}
                     <div className="flex justify-between items-start border-b border-terminal-metal-light pb-2">
                       <div>
                         <h4 className="text-sm font-extrabold text-white uppercase tracking-wider">

@@ -1,5 +1,7 @@
 # JIGSAW MASTERMIND — Station FPS & Théâtre d’enquête
 
+> **Reprise visuelle · 14 décembre 2026 :** 37 PNG individuels (28 récupérés et 9 nouveaux) sont raccordés aux dossiers d’Amanda/John et à quatre scènes de Saw I–II. Le Théâtre permet de consulter les objets et chaque pièce séparément. [Bilan du lot 01](docs/ASSET_LOT01_2026-12-14.md) · [Inventaire film par film](docs/ASSET_BACKLOG_FILMS.md) · [Références visuelles](docs/ASSET_REFERENCE_REGISTER.md). Les images restent en contrôle de fidélité ; ce lot ne constitue pas une reproduction complète 1:1 ni des animations de personnages.
+
 > [!IMPORTANT]
 > **État actuel (v2.0, build `86280ba`) :** deux piliers livrés — la **Station de contrôle** en FPS et le **Théâtre** d’enquête et de décisions. L’**Architecte**, la **Régie** et la **Victime** sont une **extension de conception non livrée**. Voir [la bible du jeu](docs/BIBLE_DU_JEU.md) et le [registre des références](docs/REFERENCES_FRANCHISE.md).
 

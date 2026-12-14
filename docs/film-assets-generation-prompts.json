@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-14",
+  "method": "built-in-imagegen",
+  "attempts": [
+    {
+      "id": "saw-i-play-me-microcassette",
+      "prompt": "Use case: precise-object-edit. Asset type: an individual high-resolution transparent game prop sprite for Saw (2004). The supplied still is the visual reference. Recreate ONLY the small clear microcassette held between the fingers, isolate it as a single object, front view with its slight perspective preserved. Match its compact squat proportions, clear pale gray plastic housing, two white reel rings, small black central window, white paper label and the exact handwritten black words \"PLAY ME\". Remove the hands and the movie background. The object must be completely visible with 10 percent empty transparent padding on every side. Faithfully preserve the visible appearance and reel placement, avoid adding decoration or brands. Realistic material rendering consistent with detailed cinematic prop sprites, neutral cool light without the scene's blue color cast. No shadow outside the object, no halo, no background, no montage, no watermark. Genuine transparent alpha.",
+      "reference": "microcassette-saw2004.jpg",
+      "result": "generated"
+    },
+    {
+      "id": "saw-i-crt-monitor",
+      "prompt": "Use case: precise-object-edit. Asset type: individual transparent game environment prop sprite for Saw (2004). Input image is a low resolution film frame used as visual reference. Recreate the dark charcoal CRT television visible around Billy, as one complete isolated TV set in nearly frontal view matching the boxy bezel and curved glass silhouette. Render the TV screen switched off, empty dark glass, so separate character artwork can be composed by the game. Keep casing proportions close to reference, preserve plain industrial older television styling, restrained tiny controls, no new logos or modern flat display. Include the whole object and 10 percent transparent padding. Detailed realistic dark metal and plastic with subtle wear, soft neutral lighting and readable edges. No person, no puppet, no room, no floor, no shadow outside object, no text, no watermark, no painted checkerboard. Actual transparent background.",
+      "reference": "billy-saw2004.jpg",
+      "result": "generated",
+      "adoptedAs": "saw-i-crt-monitor"
+    },
+    {
+      "id": "saw-i-amanda-portrait",
+      "prompt": "Use case: identity-preserve. Asset type: individual transparent upper-body portrait sprite for the game dossier, Amanda Young as played by Shawnee Smith in Saw (2004). Use the supplied actual 2004 film still as the identity, hair and clothing reference. Make one realistic cinematic portrait from head to mid torso, facing almost forward with a tense wary neutral closed-mouth expression. Match her adult facial likeness, long messy dark brown hair with lighter brown strands, pale skin, narrow thin eyebrows, dark eye makeup, and the same dark sleeveless top. Preserve the 2004 styling. The portrait represents a neutral dossier pose before the scene, without visible injury, without a device and without other people. Do not invent a full body or outfit outside the visible reference. Head and all hair fully within canvas with 10 percent margin, torso naturally cut at bottom. Carefully detailed realistic illustrated game sprite matching realistic metal props, soft neutral cool lighting, no green movie background. Genuine transparent background, no floor, no text, no labels, no border, no watermark.",
+      "reference": "amanda-saw2004-3.jpg",
+      "result": "generated",
+      "adoptedAs": "saw-i-amanda-portrait"
+    },
+    {
+      "id": "saw-i-billy-portrait",
+      "prompt": "Use case: identity-preserve. Asset type: individual transparent portrait sprite of Billy the puppet as visible on the television in Saw (2004). The reference frame is an actual 2004 screen appearance. Extract and faithfully reconstruct ONLY the visible puppet head and upper chest, no TV. Preserve the narrow elongated white puppet face, exaggerated cheeks with red spiral markings, small red lips, protruding pointed chin, dark eye sockets and eyes, long dark hair to the sides, black jacket, white shirt collar and dark red bow tie. Match the reference's hand-crafted 2004 head shape rather than later rounder modern versions. Front three-quarter pose close to the still, realistic painted puppet surface, restrained worn texture. Do not invent unseen full body, tricycle or accessories. Whole head, hair and chest visible with safe margins. Neutral soft light removes the screen's green color cast while keeping the observed red, black and ivory materials. Genuine transparent alpha background, no screen, no room, no text, no watermark.",
+      "reference": "billy-saw2004.jpg",
+      "result": "no-output-error-not-recorded"
+    },
+    {
+      "id": "saw-i-play-me-microcassette-clean",
+      "prompt": "Use case: background-extraction. Edit ONLY the background and silhouette cleanup of this microcassette game sprite. Preserve the cassette geometry, textures, perspective, white reels, central window and exact handwritten PLAY ME text pixel-faithfully. Remove every gray/white mist, glow, shadow, gradient and bright halo around the cassette: all outside the hard silhouette must be fully transparent alpha 0. No cast shadow. Keep the whole cassette intact. Preserve realistic semitransparency only within the plastic cassette itself. Place the unchanged cassette centrally with 10 percent empty transparent padding. This is a production sprite cleanup, not a redesign.",
+      "reference": "exec-7dc54973-9d06-4eba-a17b-7a8006b986ed.png",
+      "result": "generated",
+      "adoptedAs": "saw-i-play-me-microcassette"
+    },
+    {
+      "id": "saw-i-billy-portrait",
+      "prompt": "Use case: identity-preserve. Asset type: individual transparent portrait sprite of Billy the puppet as visible on the television in Saw (2004). The reference frame is an actual 2004 screen appearance. Extract and faithfully reconstruct ONLY the visible puppet head and upper chest, no TV. Preserve the narrow elongated white puppet face, exaggerated cheeks with red spiral markings, small red lips, protruding pointed chin, dark eye sockets and eyes, long dark hair to the sides, black jacket, white shirt collar and dark red bow tie. Match the reference's hand-crafted 2004 head shape rather than later rounder modern versions. Front three-quarter pose close to the still, realistic painted puppet surface, restrained worn texture. Do not invent unseen full body, tricycle or accessories. Whole head, hair and chest visible with safe margins. Neutral soft light removes the screen's green color cast while keeping the observed red, black and ivory materials. Genuine transparent alpha background, no screen, no room, no text, no watermark.",
+      "reference": "billy-saw2004.jpg",
+      "result": "blocked-output-moderation"
+    },
+    {
+      "id": "saw-i-gordon-hacksaw",
+      "prompt": "Use case: precise-object-edit. Asset type: one individual game prop sprite, Dr Gordon's hacksaw from Saw (2004), based on the supplied photo of the actual movie prop. Recreate only the complete saw as a realistic detailed sprite, matching the narrow long rectangular metal frame, black curved ribbed plastic handle at the upper right, thin dark blade along the bottom, small worn attachment details and brown-gray aged metal. Preserve the source's side-on angle and proportions exactly, no larger blade or redesign. The saw is a clean inert object, unused and without blood or scene. Keep the entire object with 10 percent transparent padding. Soft neutral light; no floor, no background, no cast shadow, no glow or halo, no text, no watermark. A single isolated full prop, not an instruction sheet. Genuine transparent alpha.",
+      "reference": "hacksaw-gordon-propstore.jpg",
+      "result": "generated",
+      "adoptedAs": "saw-i-gordon-hacksaw"
+    },
+    {
+      "id": "saw-i-john-portrait",
+      "prompt": "Use case: identity-preserve. Asset type: transparent individual dossier portrait of John Kramer as portrayed by Tobin Bell in Saw (2004). Use the supplied hospital closeup as the facial identity and white t-shirt reference. Reconstruct a neutral upright portrait, from top of head to upper chest, facing slightly right with calm open eyes, closed mouth and subdued expression. Match the older man's long lined face, thin lips, high balding forehead and very sparse short gray-white hair, no beard, plain white crew-neck t-shirt, no coat or hood. This is a neutral dossier portrait, not a medical scene. Only head and shoulders documented by the input, do not invent full body. Realistic cinematic game character rendering, soft neutral light to remove blue film color cast. Complete head and shoulders framed with generous margins and transparent background. No injury, no blood, no other person, no bed, no text, no labels, no border, no watermark.",
+      "reference": "john-saw2004-hospital.jpg",
+      "result": "generated",
+      "adoptedAs": "saw-i-john-portrait"
+    },
+    {
+      "id": "saw-i-hacksaw-frame",
+      "prompt": "Use case: precise-object-edit. Individual modular prop sprite for Saw (2004), based on the supplied complete movie prop. Produce ONLY its long thin metal FRAME, with the upper straight rail, the downward curved front at the left, and the narrow rear vertical support at the right. Remove the black plastic handle, the entire lower blade strip and the small wing nut. Preserve the reference's worn brown-gray metal surface and exact side-view silhouette/diagonal orientation. This is simply one isolated visual layer for a game prop, not technical plans. Full piece visible with generous transparent padding. Detailed realistic metal, neutral light, no backdrop, floor, glow, halo, shadows outside the object, text, diagram or watermark. Genuine transparent alpha.",
+      "reference": "hacksaw-gordon-propstore.jpg",
+      "result": "generated"
+    },
+    {
+      "id": "saw-i-hacksaw-handle",
+      "prompt": "Use case: precise-object-edit. Individual modular prop sprite for Saw (2004), referenced to this photo of the actual prop. Produce ONLY the black PLASTIC HANDLE seen at the upper right, separated from all metal. Faithfully match its downward-curving grip, transverse ribs, finger scallops, subtly worn brown top collar and dull black material. Preserve the reference side angle and geometry. No saw frame, blade, screws outside the handle, no new design. One complete isolated handle with 12 percent transparent margin, neutral lighting, realistic detailed game sprite. No scene, no floor, no shadow outside object, no glow, no labels, no watermark. Genuine transparent background.",
+      "reference": "hacksaw-gordon-propstore.jpg",
+      "result": "generated",
+      "adoptedAs": "saw-i-hacksaw-handle"
+    },
+    {
+      "id": "saw-i-hacksaw-blade",
+      "prompt": "Use case: precise-object-edit. Individual modular prop sprite for Saw (2004), based on this actual film prop photo. Isolate ONLY the very long thin BOTTOM METAL STRIP of the saw, the blade visible between the two ends of the frame. Preserve its narrow straight profile, muted brown-gray worn material, subtle fine edge and small round end holes. Match the same diagonal left-lower to right-upper orientation as the original photo. Do not generate any handle, frame, extra tools or instruction graphics. Complete visual game prop layer centered with 12 percent genuine transparent padding. Soft neutral light, no external shadow or halo, no writing or watermark.",
+      "reference": "hacksaw-gordon-propstore.jpg",
+      "result": "generated",
+      "adoptedAs": "saw-i-hacksaw-blade"
+    },
+    {
+      "id": "saw-i-hacksaw-wingnut",
+      "prompt": "Use case: precise-object-edit. Individual modular game prop sprite for Saw (2004). From the supplied photo of the movie prop, reproduce ONLY the little dark metal wing nut at the rear attachment just below the handle, as a separate close-up sprite. Match the two short uneven ear shapes, squat central body and worn brown-gray metal, three-quarter angle close to the visible reference. Do not include surrounding blade, handle or frame. One complete object with substantial empty transparent padding, detailed realistic texture, neutral soft lighting. No measurements, diagram, text, watermark, floor, cast shadow, glow or background. Real transparent alpha.",
+      "reference": "hacksaw-gordon-propstore.jpg",
+      "result": "generated"
+    },
+    {
+      "id": "saw-i-hacksaw-frame-clean",
+      "prompt": "Use case: background-extraction. Edit this existing game sprite ONLY to remove the broad soft gray-brown glow/halo around the metal object. Preserve the shape, all internal holes, surface texture, color, angle, scale and composition of the metal piece. Every pixel outside the object's physical hard silhouette must become fully transparent (alpha zero); no cast shadow, no gradient, no haze. Preserve antialiasing only within a single narrow edge transition. Keep actual empty gaps and holes transparent. Do not redesign, add or remove any metal detail. No text. Return this same complete object on genuine clean transparency.",
+      "reference": "exec-c3d73026-b627-41a5-bfd8-7be9312a2ca3.png",
+      "result": "generated",
+      "adoptedAs": "saw-i-hacksaw-frame"
+    },
+    {
+      "id": "saw-i-hacksaw-wingnut-clean",
+      "prompt": "Use case: background-extraction. Edit this existing game sprite ONLY to remove the broad soft gray-brown glow/halo around the metal object. Preserve the shape, all internal holes, surface texture, color, angle, scale and composition of the metal piece. Every pixel outside the object's physical hard silhouette must become fully transparent (alpha zero); no cast shadow, no gradient, no haze. Preserve antialiasing only within a single narrow edge transition. Keep actual empty gaps and holes transparent. Do not redesign, add or remove any metal detail. No text. Return this same complete object on genuine clean transparency.",
+      "reference": "exec-a40dbf60-e882-48b4-b9b1-a2d905f7faad.png",
+      "result": "generated",
+      "adoptedAs": "saw-i-hacksaw-wingnut"
+    }
+  ]
+}
