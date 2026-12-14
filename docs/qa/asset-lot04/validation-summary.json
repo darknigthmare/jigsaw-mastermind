@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "tests": {
+    "command": "npm test",
+    "files": 23,
+    "passed": 176,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "success": true,
+    "jsBytesDisplayedKb": 776.35,
+    "jsGzipDisplayedKb": 207.2,
+    "cssDisplayedKb": 84.33,
+    "warning": "JavaScript bundle exceeds 500 kB"
+  },
+  "lint": {
+    "command": "npm run lint",
+    "errors": 0,
+    "warnings": 5,
+    "files": [
+      "src/context/AppContext.tsx",
+      "src/services/sound.ts"
+    ]
+  },
+  "assets": {
+    "command": "npm run assets:check",
+    "pngCount": 69,
+    "groupCount": 19,
+    "sizeBytes": 95852059
+  },
+  "diffCheck": {
+    "command": "git diff --check",
+    "success": true
+  }
+}

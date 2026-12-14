@@ -32,10 +32,14 @@ const knownScenes = new Set(readdirSync(new URL('src/services/', root))
 
 // PNGs are checked after decompression, including their real alpha values.
 // This rejects an opaque checkerboard mistakenly delivered as transparency.
-function inspectPng(bytes, id) {
+function inspectPng(bytes, id, allowOpaqueRgb = false) {
   if (!bytes.subarray(0, 8).equals(Buffer.from([137,80,78,71,13,10,26,10]))) fail(`${id}: invalid PNG`);
   const width = bytes.readUInt32BE(16), height = bytes.readUInt32BE(20);
-  if (bytes[24] !== 8 || bytes[25] !== 6 || bytes[28] !== 0) fail(`${id}: expected an 8-bit, non-interlaced RGBA PNG`);
+  const hasAlpha = bytes[25] === 6;
+  if (bytes[24] !== 8 || bytes[28] !== 0 || (!hasAlpha && !(allowOpaqueRgb && bytes[25] === 2))) {
+    fail(`${id}: expected an 8-bit, non-interlaced ${allowOpaqueRgb ? 'RGB or RGBA' : 'RGBA'} PNG`);
+  }
+  const bytesPerPixel = hasAlpha ? 4 : 3;
   const parts = [];
   for (let offset = 8; offset < bytes.length;) {
     const length = bytes.readUInt32BE(offset);
@@ -45,7 +49,7 @@ function inspectPng(bytes, id) {
     offset += length + 12;
   }
   const raw = inflateSync(Buffer.concat(parts));
-  const stride = width * 4;
+  const stride = width * bytesPerPixel;
   if (raw.length !== height * (stride + 1)) fail(`${id}: invalid pixel data`);
   let previous = Buffer.alloc(stride), transparent = 0, visible = 0;
   for (let y = 0; y < height; y++) {
@@ -53,12 +57,16 @@ function inspectPng(bytes, id) {
     if (filter > 4) fail(`${id}: unsupported filter`);
     const row = Buffer.alloc(stride);
     for (let x = 0; x < stride; x++) {
-      const a = x >= 4 ? row[x - 4] : 0, b = previous[x], c = x >= 4 ? previous[x - 4] : 0;
+      const a = x >= bytesPerPixel ? row[x - bytesPerPixel] : 0, b = previous[x], c = x >= bytesPerPixel ? previous[x - bytesPerPixel] : 0;
       const p = a + b - c;
       const pa = Math.abs(p - a), pb = Math.abs(p - b), pc = Math.abs(p - c);
       const predictor = filter === 0 ? 0 : filter === 1 ? a : filter === 2 ? b : filter === 3 ? Math.floor((a + b) / 2) : pa <= pb && pa <= pc ? a : pb <= pc ? b : c;
       row[x] = (raw[offset + 1 + x] + predictor) & 255;
-      if (x % 4 === 3) { if (row[x] === 0) transparent++; if (row[x] > 127) visible++; }
+      if (x % bytesPerPixel === bytesPerPixel - 1) {
+        const alpha = hasAlpha ? row[x] : 255;
+        if (alpha === 0) transparent++;
+        if (alpha > 127) visible++;
+      }
     }
     previous = row;
   }
@@ -77,9 +85,10 @@ for (const asset of manifest.assets) {
   if (asset.characterId && (asset.category !== 'character' || !canonicalCharacters.has(asset.characterId))) fail(`${asset.id}: invalid canonical character`);
   const bytes = readFileSync(new URL(`public/${asset.src}`, root));
   if (createHash('sha256').update(bytes).digest('hex') !== asset.sha256) fail(`${asset.id}: SHA-256 mismatch`);
-  const png = inspectPng(bytes, asset.id);
+  const allowsOpaqueImage = ['environment', 'texture'].includes(asset.category);
+  const png = inspectPng(bytes, asset.id, allowsOpaqueImage);
   if (png.width !== asset.width || png.height !== asset.height) fail(`${asset.id}: dimensions mismatch`);
-  if (!['environment', 'texture'].includes(asset.category) && png.transparent === 0) fail(`${asset.id}: no transparent pixels`);
+  if (!allowsOpaqueImage && png.transparent === 0) fail(`${asset.id}: no transparent pixels`);
   bytesTotal += bytes.length;
 }
 for (const group of manifest.groups) {

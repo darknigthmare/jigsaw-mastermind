@@ -40,6 +40,77 @@ afterEach(() => {
 });
 
 describe('Film visuals linked to theatre inspection points', () => {
+  it('opens the bathroom fixtures and wall clock from their inspection points', () => {
+    render(<TheatreScene {...sceneProps} />);
+    for (const [zone, id] of [
+      ['Grille de dalles', 'saw-i-bathroom-empty-set'],
+      ['Grille de dalles', 'saw-i-bathtub'],
+      ['Grille de dalles', 'saw-i-sink'],
+      ['Grille de dalles', 'saw-i-urinal'],
+      ['Registre d’entretien', 'saw-i-bathroom-clock'],
+      ['Néon', 'saw-i-fluorescent-light'],
+      ['Registre d’entretien', 'saw-i-bathroom-phone'],
+      ['Grille de dalles', 'saw-i-toilet-cistern-lid'],
+      ['Grille de dalles', 'saw-i-toilet-open-cistern'],
+      ['Chaîne au tuyau', 'saw-i-gordon-ankle-cuff'],
+      ['Chaîne au tuyau', 'saw-i-gordon-padlock'],
+      ['Chaîne au tuyau', 'saw-i-bathroom-chain-segment'],
+    ]) {
+      const asset = filmAssets.getFilmAssetsForScene('test-s1-bathroom').find(item => item.id === id)!;
+      expect(asset, id).toBeDefined();
+      fireEvent.click(screen.getByRole('button', { name: `Examiner ${zone}` }));
+      const trigger = screen.getByRole('button', { name: `Ouvrir le visuel : ${asset.title}` });
+      fireEvent.click(trigger);
+      expect((screen.getByRole('combobox', { name: 'Collection' }) as HTMLSelectElement).value).toBe(asset.groupId);
+      expect(screen.getByRole('img', { name: asset.title }).getAttribute('src')).toBe(`/${asset.src}`);
+      fireEvent.click(screen.getByRole('button', { name: 'Revenir au point d’inspection' }));
+      expect(document.activeElement).toBe(trigger);
+    }
+  });
+
+  it('keeps the investigators and Zep associated with the scenes where they appear', () => {
+    const sceneIds = ['test-s1-drill-chair', 'test-s1-shotgun-hallway', 'test-s1-zep-hostage'];
+    const linkedTests = sceneIds.map(id => PRELOADED_TESTS.find(test => test.id === id)!);
+    const { rerender } = render(<TheatreScene {...sceneProps} tests={linkedTests} />);
+    for (const [index, zone, id] of [
+      [0, 'Établi', 'saw-i-tapp-portrait'],
+      [0, 'Établi', 'saw-i-sing-portrait'],
+      [1, 'Tableau de service', 'saw-i-sing-portrait'],
+      [2, 'Trois transcriptions', 'saw-i-zep-portrait'],
+    ] as const) {
+      rerender(<TheatreScene {...sceneProps} tests={linkedTests} currentTestIndex={index} />);
+      const asset = filmAssets.getFilmAssetsForScene(sceneIds[index]).find(item => item.id === id)!;
+      expect(asset, id).toBeDefined();
+      fireEvent.click(screen.getByRole('button', { name: `Examiner ${zone}` }));
+      fireEvent.click(screen.getByRole('button', { name: `Ouvrir le visuel : ${asset.title}` }));
+      expect(screen.getByRole('img', { name: asset.title }).getAttribute('src')).toBe(`/${asset.src}`);
+    }
+    expect(getFilmAssetsForInspection('test-s1-shotgun-hallway', 'tableau').map(asset => asset.id))
+      .toEqual(['saw-i-sing-portrait']);
+    expect(getFilmAssetsForInspection('test-s1-zep-hostage', 'transcriptions').map(asset => asset.id))
+      .toEqual(['saw-i-zep-portrait']);
+    expect(getFilmAssetsForInspection('test-s2-death-mask', 'etabli')).toEqual([]);
+  });
+
+  it('opens Billy and his separate tricycle pieces without moving them into another film', () => {
+    render(<TheatreScene {...sceneProps} currentTestIndex={1} />);
+    const sceneAssets = filmAssets.getFilmAssetsForScene('test-s1-bear-trap');
+    const complete = sceneAssets.find(asset => asset.id === 'saw-i-billy-tricycle')!;
+    const emptyTricycle = sceneAssets.find(asset => asset.id === 'saw-i-billy-tricycle-empty')!;
+    const wheel = sceneAssets.find(asset => asset.id === 'saw-i-billy-tricycle-front-wheel')!;
+    fireEvent.click(screen.getByRole('button', { name: 'Examiner Magnétophone' }));
+    fireEvent.click(screen.getByRole('button', { name: `Ouvrir le visuel : ${complete.title}` }));
+    expect(screen.getByRole('img', { name: complete.title })).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Examiner Chaise' }));
+    fireEvent.click(screen.getByRole('button', { name: `Ouvrir le visuel : ${emptyTricycle.title}` }));
+    expect(screen.getByRole('button', { name: /^Pièces/ }).getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByRole('img', { name: emptyTricycle.title })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: `Voir ${wheel.title}` }));
+    expect(screen.getByRole('img', { name: wheel.title }).getAttribute('src')).toBe(`/${wheel.src}`);
+    expect(filmAssets.getFilmAssetsForScene('test-s2-death-mask').some(asset => asset.groupId === complete.groupId)).toBe(false);
+  });
+
   it('opens the exact piece, focuses its preview and returns to the triggering inspection link', () => {
     render(<TheatreScene {...sceneProps} />);
     fireEvent.click(screen.getByRole('button', { name: 'Examiner Chaîne au tuyau' }));
@@ -83,7 +154,7 @@ describe('Film visuals linked to theatre inspection points', () => {
   it('omits links when their assets are unavailable, without substituting a similar piece from another film', () => {
     const originalGetAssets = filmAssets.getFilmAssetsForScene;
     vi.spyOn(filmAssets, 'getFilmAssetsForScene').mockImplementation(testId =>
-      originalGetAssets(testId).filter(asset => !asset.id.startsWith('saw-i-hacksaw') && asset.id !== 'saw-i-gordon-hacksaw'));
+      originalGetAssets(testId).filter(asset => !['gordon-hacksaw', 'gordon-restraint'].includes(asset.groupId)));
     render(<TheatreScene {...sceneProps} />);
     fireEvent.click(screen.getByRole('button', { name: 'Examiner Chaîne au tuyau' }));
     expect(screen.queryByRole('group', { name: 'Dossier visuel du film' })).toBeNull();

@@ -8,7 +8,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import * as db from '../services/db';
 import { AppProvider, useApp } from '../context/AppContext';
 import { TheatreScene } from '../components/common/TheatreScene';
-import { PRELOADED_CAMPAIGNS } from '../services/preloadedData';
+import { PRELOADED_CAMPAIGNS, SAW_I_SUPPORTING_CONTENT_ID } from '../services/preloadedData';
 import { DERNIER_RELAIS_CONTENT_ID, DERNIER_RELAIS_TESTS } from '../services/dernierRelaisData';
 import { UNE_DE_MINUIT_CONTENT_ID } from '../services/laUneDeMinuitData';
 import {
@@ -29,7 +29,7 @@ const decision = (choiceId: string) => ({
 
 function seedRoster() {
   localStorage.setItem(db.CONTENT_INSTALLATIONS_KEY, JSON.stringify([
-    DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, ROSTER_CONTENT_ID,
+    DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, ROSTER_CONTENT_ID, SAW_I_SUPPORTING_CONTENT_ID,
   ]));
   db.saveCampaigns([ROSTER_CAMPAIGN]);
   db.saveCharacters(ROSTER_CHARACTERS);
@@ -43,7 +43,7 @@ afterEach(() => { cleanup(); vi.useRealTimers(); vi.restoreAllMocks(); localStor
 
 describe('Le Roster: additive delivery', () => {
   it('adds the ten-room campaign, its five dossiers and its chapters to an existing library once', () => {
-    localStorage.setItem(db.CONTENT_INSTALLATIONS_KEY, JSON.stringify([DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID]));
+    localStorage.setItem(db.CONTENT_INSTALLATIONS_KEY, JSON.stringify([DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, SAW_I_SUPPORTING_CONTENT_ID]));
     db.saveCampaigns([PRELOADED_CAMPAIGNS[0]]);
     db.saveCharacters([]);
     db.saveTests([DERNIER_RELAIS_TESTS[0]]);
@@ -55,7 +55,7 @@ describe('Le Roster: additive delivery', () => {
     expect(db.getTests()).toEqual([DERNIER_RELAIS_TESTS[0], ...ROSTER_TESTS]);
     expect(db.getCharacters()).toEqual(ROSTER_CHARACTERS);
     expect(JSON.parse(localStorage.getItem(db.CONTENT_INSTALLATIONS_KEY)!))
-      .toEqual([DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, ROSTER_CONTENT_ID]);
+      .toEqual([DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, SAW_I_SUPPORTING_CONTENT_ID, ROSTER_CONTENT_ID]);
 
     db.saveCampaigns([{ ...ROSTER_CAMPAIGN, title: 'Mon roster réécrit' }]);
     db.initializeDB();

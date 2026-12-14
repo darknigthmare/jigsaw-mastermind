@@ -2,7 +2,7 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { Dossiers } from '../views/Dossiers';
-import { PRELOADED_CHARACTERS } from '../services/preloadedData';
+import { PRELOADED_CHARACTERS, SAW_I_SUPPORTING_CHARACTERS } from '../services/preloadedData';
 import { getCharacterPortrait } from '../data/filmAssets';
 import type { CharacterProfile } from '../types';
 
@@ -18,6 +18,29 @@ vi.mock('../context/AppContext', () => ({ useApp: () => app }));
 afterEach(() => { cleanup(); vi.clearAllMocks(); });
 
 describe('Canonical dossier portraits', () => {
+  it('renders Zep, Tapp and Sing from their exact canonical IDs without assigning images to custom namesakes', () => {
+    app.characters = [
+      ...SAW_I_SUPPORTING_CHARACTERS,
+      ...SAW_I_SUPPORTING_CHARACTERS.map(character => ({
+        ...character, id: `custom-${character.id}`, canonStatus: 'custom' as const,
+        notes: 'Ma version de ce personnage.',
+      })),
+    ];
+    const originalProfiles = structuredClone(app.characters);
+    render(<Dossiers />);
+
+    expect(screen.getAllByRole('img')).toHaveLength(3);
+    for (const character of SAW_I_SUPPORTING_CHARACTERS) {
+      const asset = getCharacterPortrait(character.id)!;
+      expect(asset, character.id).toBeDefined();
+      const image = screen.getByRole('img', { name: `Portrait de ${character.name} dans Saw (2004)` });
+      expect(image.getAttribute('src')).toBe(`${import.meta.env.BASE_URL}${asset.src}`);
+      expect(getCharacterPortrait(`custom-${character.id}`)).toBeUndefined();
+    }
+    expect(app.characters).toEqual(originalProfiles);
+    expect(app.updateCharacter).not.toHaveBeenCalled();
+  });
+
   it('uses explicit Amanda and John identities, preserves custom namesakes and survives a missing portrait', () => {
     const amanda = PRELOADED_CHARACTERS.find(character => character.id === 'canon-amanda-young')!;
     const john = PRELOADED_CHARACTERS.find(character => character.id === 'canon-john-kramer')!;

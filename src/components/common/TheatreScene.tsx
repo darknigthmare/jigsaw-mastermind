@@ -3,6 +3,7 @@ import { ArrowDown, Check, Eye, FileText, MapPin, ScanSearch } from 'lucide-reac
 import type { Campaign, SymbolicTest } from '../../types';
 import { TheatreWorkspace } from './TheatreWorkspace';
 import { FilmAssetInspector } from './FilmAssetInspector';
+import { FilmSetExplorer } from './FilmSetExplorer';
 import type { FilmAssetInspectionRequest } from './FilmAssetInspector';
 import { getFilmAssetsForInspection } from '../../services/filmAssetInspection';
 import { getTheatreWorkspaceFamily } from './theatreWorkspaceData';
@@ -1167,10 +1168,13 @@ function SceneView({ scene, testId, onOpenAsset }: {
 function IllustratedScene({ scene, testId }: { scene: OriginalScene; testId: string }) {
   const [inspectionRequest, setInspectionRequest] = useState<FilmAssetInspectionRequest>();
   const returnTarget = useRef<HTMLButtonElement | null>(null);
+  const returnSource = useRef<'scene' | 'set'>('scene');
   const roomRef = useRef<HTMLDivElement>(null);
+  const setRef = useRef<HTMLDivElement>(null);
 
-  function openAsset(assetId: string, origin: HTMLButtonElement) {
+  function openAsset(assetId: string, origin: HTMLButtonElement, source: 'scene' | 'set' = 'scene') {
     returnTarget.current = origin;
+    returnSource.current = source;
     setInspectionRequest(previous => ({ assetId, requestId: (previous?.requestId ?? 0) + 1 }));
   }
 
@@ -1178,7 +1182,11 @@ function IllustratedScene({ scene, testId }: { scene: OriginalScene; testId: str
     if (returnTarget.current?.isConnected) {
       returnTarget.current.focus();
     } else {
-      roomRef.current?.querySelector<HTMLButtonElement>('.theatre-scene__zone-list button[aria-pressed="true"]')?.focus();
+      const setTarget = returnSource.current === 'set'
+        ? setRef.current?.querySelector<HTMLButtonElement>('.film-set-explorer__objects button[aria-pressed="true"], .film-set-explorer__toggle[aria-expanded="false"]')
+        : undefined;
+      const fallback = setTarget ?? roomRef.current?.querySelector<HTMLButtonElement>('.theatre-scene__zone-list button[aria-pressed="true"]');
+      fallback?.focus();
     }
   }
 
@@ -1186,6 +1194,9 @@ function IllustratedScene({ scene, testId }: { scene: OriginalScene; testId: str
     <>
       <div ref={roomRef} className="theatre-scene__room">
         <SceneView scene={scene} testId={testId} onOpenAsset={openAsset} />
+      </div>
+      <div ref={setRef}>
+        <FilmSetExplorer testId={testId} onOpenAsset={(assetId, origin) => openAsset(assetId, origin, 'set')} />
       </div>
       <FilmAssetInspector testId={testId} inspectionRequest={inspectionRequest} onReturnToScene={returnToInspection} />
     </>

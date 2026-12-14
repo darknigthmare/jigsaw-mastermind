@@ -257,6 +257,445 @@
       "references": [
         "saw-i-adam-seated.png"
       ]
+    },
+    {
+      "id": "saw-i-zep-portrait",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: identity-preserve / background-extraction. Edit the supplied Saw (2004) film references into ONE transparent individual dossier portrait of Zep Hindle (Michael Emerson as he appears in this film). Image 1 is the principal identity reference: preserve its uninjured face, wide pale blue-gray eyes, deep eye sockets, long narrow nose, slim face, clean-shaven skin with slight stubble, anxious alert expression and slightly parted lips. Image 2 is ONLY a supporting reference for his short dark spiky hair silhouette and dark zip-front hooded jacket over a dark V-neck shirt. Do not copy the bruises, blood, gun, hands or action pose from image 2. Use the same uninjured state as image 1 and the apartment hostage sequence. Frame the entire head, neck, both shoulders and upper chest as a realistic game dossier bust, with a straight horizontal crop across the lower chest and a little transparent margin around hair and shoulders. Keep the slight three-quarter face angle from image 1. Preserve this exact character's facial proportions, skin texture and period hairstyle; gently lift dark scene lighting without glamour lighting or recoloring the outfit. Remove all background, props, other people and hands. True RGBA cutout with a fully transparent background: no shadow, no glow, no pale fringe, no backdrop or painted checkerboard, no labels, no border, no logo. Do not replace him with a generic face or change his age.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-zep-portrait.png",
+      "referenceInputs": [
+        "refs-lot03-characters/zep-imdb.jpg",
+        "refs-lot03-characters/SAW_2004_59.jpg"
+      ],
+      "review": "Visually inspected against the specified references; RGBA and real transparent pixels verified. Kept review-needed for reconstructed bust geometry, detail and low-alpha edge pixels."
+    },
+    {
+      "id": "saw-i-tapp-portrait",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: identity-preserve / background-extraction. Edit the supplied Saw (2004) reference images into ONE individual transparent dossier portrait of Detective David Tapp (Danny Glover as he appears in this film). Image 1 is the principal identity and costume reference, a production still; image 2 confirms the same character and outfit in the workshop. Extract and reconstruct only his head, neck, shoulders and upper chest, with a straight horizontal bust crop at the bottom. Keep the 2004 facial likeness, mature age, short receding salt-and-pepper black hair, natural forehead/cheek wrinkles, short moustache and close beard, serious alert expression and slightly three-quarter head turn seen in image 1. Keep the dark charcoal jacket with narrow pinstripes and open pale blue shirt collar; no tie, no badges or additions. Lower arms out of frame and remove all hands, weapons, other people and scenery. Preserve realistic skin and clothing texture, subtly balance the scene illumination enough to read as a clean game portrait without inventing facial details or glamour lighting. Entire head and both shoulder edges inside the image with a small transparent margin. The output must be a true RGBA cutout with a fully transparent background: no shadow, no glow, no pale fringe, no checkerboard painted into pixels, no border, no labels, no logos, no text. High fidelity to the two references; do not make a generic detective or change his facial proportions.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-tapp-portrait.png",
+      "referenceInputs": [
+        "refs-lot03-characters/SAW_2004_Promo_1.jpg",
+        "lot03-references/outnow-015.jpg"
+      ],
+      "review": "Visually inspected against the specified references; RGBA and real transparent pixels verified. Kept review-needed for reconstructed bust geometry, detail and low-alpha edge pixels."
+    },
+    {
+      "id": "saw-i-sing-portrait",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: identity-preserve / background-extraction. Edit these two inspected Saw (2004) film frames into ONE transparent individual dossier portrait of Detective Steven Sing (Ken Leung in this film). Image 1 is the principal face reference; image 2 documents the shirt, patterned tie and jacket in the same workshop scene. Preserve his actual 2004 facial identity, age, natural proportions, clean-shaven narrow face, short black hair brushed back with the visible receding hairline, dark eyes and alert serious expression. Frame a head-and-shoulders bust ending in a straight horizontal crop across the upper chest. Keep the dark worn jacket with broad lapels, muted gray-olive shirt and brown patterned tie from the second image; retain the tie pattern as far as the reference supports it. Remove the hands, guns, other figures and all background. Arms are below the crop. Do not copy the pose of holding a weapon into the portrait. Keep the slight three-quarter face angle of image 1 and realistic skin and fabric detail. Gently lift the very dark green scene illumination for visibility while preserving the original face and clothing colors; no glamour light. Leave clear transparent space around all hair and shoulder edges. True RGBA transparency, no background pixels, no haze or pale fringe, no glow, no shadow outside the person, no painted checkerboard, no labels, no border, no logo. The result should look like a carefully isolated portrait of this exact character, not a generic detective.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-sing-portrait.png",
+      "referenceInputs": [
+        "refs-lot03-characters/SAW_2004_38.jpg",
+        "refs-lot03-characters/SAW_2004_21.jpg"
+      ],
+      "review": "Visually inspected against the specified references; RGBA and real transparent pixels verified. Kept review-needed for reconstructed bust geometry, detail and low-alpha edge pixels."
+    },
+    {
+      "id": "saw-i-bathroom-clock",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: a single transparent PNG environment prop sprite for the Saw (2004) game. Input image is an inspected two-panel film reference: use ONLY the round wall clock shown clearly in the LOWER panel. Recreate that exact visible clock as one clean isolated object, matching its slightly oblique front view, circular broad silver-grey rim, pale blue-white face, black Arabic numerals 1 through 12, fine black minute ticks, compact central black hub, distinctive narrow dark pointed hands and the hand positions visible in the reference (hour near 12, long hand near 1, thin seconds hand pointing down-right). Preserve the proportions and restrained cool illumination; the rim must remain a smooth silver-grey ring, not rusty, not ornate. Show the complete outer rim with modest transparent margin. The clock itself is opaque; background is genuinely transparent. Exclude all tiled wall, pipes, reference annotations, purple circle, black panels, labels and all objects outside the clock. No text other than the observed clock numerals, no new logo, no floor, no shadow plane, no glow, no white matte fringe, no decorative backdrop. One clock only, faithful film prop cutout.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathroom-clock.png",
+      "referenceInputs": [
+        "lot03-bathroom-references/clock-mm.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-bathtub",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: one individual transparent PNG set-prop sprite for Saw (2004). Extract and recreate ONLY the old bathtub visible behind Adam in these three inspected film frames. Image 1 provides the corner viewpoint and side wall; image 2 the room-wide silhouette; image 3 the close detail of the battered rim and stained exterior. Preserve the observed long low rectangular bath, rounded interior corners, narrow thick rolled enamel rim, almost flat front skirt down to the ground, dark olive-brown and black staining with remnants of dirty grey-white enamel. It is the same derelict utilitarian tub from the film, not a modern tub and not an ornamental claw-foot bath. Render the entire empty tub in a three-quarter view from its front-left and slightly above, enough to see the interior and long exterior side. Keep the observed proportions, mottled worn surface and restrained cool blue illumination. Reconstruct only the small occluded portions required for one complete sprite, without adding decorative details. No feet, no pedestal, no shower, no new taps or plumbing, no person, no clothes, no chains, no water effects, no detached objects. All walls, floor, neighbouring toilet and unrelated pipes are excluded. The whole tub must fit inside the canvas with a transparent margin. The tub is opaque; the background is genuinely transparent. No contact-shadow plane, no glow, no white matte fringe, no text, no collage. One bathtub only.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathtub.png",
+      "referenceInputs": [
+        "lot03-bathroom-references/looper-adam-tub.jpg",
+        "lot03-bathroom-references/bathroom-ringer.jpg",
+        "lot03-bathroom-references/fancaps-6371818.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-sink",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: a single transparent PNG environment prop sprite for Saw (2004). Recreate and isolate ONE of the wall-mounted ceramic washbasins visible in these inspected film frames. Image 1 shows the two washbasins together on the left side of the bathroom; image 2 shows the same fixtures at the far right in a wider, higher-resolution view. Follow those observed basins: small old off-white enamel/ceramic utility washbasin, rectangular back edge against the wall, rounded front corners, deep curved basin bowl with thick worn lip, stained blue-grey white surfaces and dark brown age marks. Preserve the modest worn fittings visible at its rear and only the short visible exposed drainage plumbing directly beneath it. Render one complete basin, shown in a three-quarter view from the front and slightly above, with enough room to see the bowl, front apron and short drain underneath. Preserve the source's utilitarian silhouette and cool blue light. Do not redesign as a modern pedestal sink, vanity cabinet, stone bowl, ornate Victorian sink or kitchen sink. Do not add a tall mixer faucet or an elaborate new pipe assembly. Reconstruct only small obscured portions required for a complete sprite. No other basin, no person, no floor, no tile wall, no mirror, no room section, no industrial wall pipes, no text or labels. The basin is opaque and everything around it is genuinely transparent, with generous transparent padding, no cast-shadow plane and no glow or white matte fringe.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-sink.png",
+      "referenceInputs": [
+        "lot03-bathroom-references/filmsite-saw5.jpg",
+        "lot03-bathroom-references/bathroom-ringer.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-billy-tricycle",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: a single transparent PNG game sprite for the Saw (2004) film asset collection. Image 1 is the primary film reference and edit target showing Billy the Puppet seated on his red tricycle in Amanda's room. Image 2 is a supporting film still showing the same early puppet face, black suit and red tricycle from closer to the front. Extract and faithfully reconstruct ONLY the complete puppet together with his tricycle, isolated on genuine transparent alpha. Preserve the early film's rough pale papier-mache face, carved long cheeks and chin, red cheek spirals, dark eyes with red centers, sparse messy black hair, black suit with waistcoat and white shirt, red bow tie and red pocket square, white gloves gripping the curved metal handlebar, black trousers and red shoes. Preserve the visibly old dark red tricycle, its thin spoked wheels, dark tires, pedals and small ribbed silver front ornament. Keep the whole puppet, all three wheels and the tricycle inside the canvas with a small clear margin; use the frontal slightly three-quarter view seen in image 1. Do not redesign the head into later sequel or toy versions. Make shadowed visible surfaces readable but keep their observed shapes and materials; only unobtrusively infer the tiny occluded sections needed to complete the outline. No room, wall, floor, cast shadow, green color field, people, words, labels, frame, collage, painted checkerboard, glow or white edge halo. High-detail realistic movie-prop sprite, no active motion and no blood.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-billy-tricycle.png",
+      "referenceInputs": [
+        "https://res.cloudinary.com/jerrick/image/upload/v1508986872/owortkxl1y7f93ldvjdg.jpg",
+        "https://media.creepyshake.com/uploads/image/de53990abb9d44c9a4fdac06b36b1284_large.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-billy-seated",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one individual transparent character/puppet sprite. Input is the generated Billy-on-tricycle asset based on the Saw (2004) references. Keep ONLY BILLY THE PUPPET in the exact seated pose, at the same camera angle, size and location in the canvas. Remove the entire tricycle, handlebars, pedals and every metal/wheel part, leaving real transparent alpha there. Keep the seated puppet complete from hair to red shoes: the same rough pale long-chinned face, red spiral cheek markings and eyes, messy black hair, black suit and trousers, white shirt, red bow tie and pocket square, white gloves and red shoes. Preserve the arms extended forward and curled gloved fingers in the riding pose, but no handlebar visible between or inside his hands; keep knees bent and shoes as in the original. Complete only small clothing/glove surfaces previously occluded by the removed bicycle. Preserve costume texture, lighting and facial shape. No chair or new support, no floor, background, shadow, diagram, labels, extra limbs, white matte edge or halo. Single isolated seated puppet, no scene and no animation sheet.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-billy-seated.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-billy-tricycle.png"
+      ]
+    },
+    {
+      "id": "saw-i-billy-tricycle-empty",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one independent transparent game sprite, external scenery prop. Input image is the approved-in-progress Billy-on-tricycle sprite for Saw (2004). Create the EMPTY TRICYCLE ONLY, removing the puppet and every part of his body, clothes, gloves and shoes. Keep the existing red tricycle's exact visible silhouette, frontal slightly three-quarter camera view, worn dark red paint, slender spoked wheels, dark tires, pedals, curved aged silver handlebar and small vertically ribbed silver front ornament. Reconstruct only the outside surfaces of the saddle and simple frame where the removed puppet hid them, coherently with the same old tricycle. Keep all three wheels and the handlebar fully inside the image. Preserve the observed perspective; do not turn it into a modern plastic child's toy, no backrest, no extra wheels, no decorations, no labels. Entire background and space between frame/wheel spokes must be genuine transparent alpha. No floor, shadow oval, halo, glow, white matte or checkerboard. Produce a single complete empty-tricycle sprite, no parts diagram or collage.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-billy-tricycle-empty.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-billy-tricycle.png"
+      ]
+    },
+    {
+      "id": "saw-i-billy-tricycle-front-wheel",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: a single separated decorative game-sprite component from the Saw (2004) tricycle asset. Image 1 is the empty tricycle sprite. Extract ONLY its LARGE FRONT WHEEL, keeping the very same slightly three-quarter elliptical perspective, aged black rubber tire, thin worn dark-red rim and thin red radial spokes and hub. Exclude the fork, pedals, crank arms, frame, rear wheels, ornament, puppet and all other objects. Where the fork or pedal obscured a tiny part of the rim or spokes, complete that outside visible surface consistently. Center this single intact wheel with clear transparent margin all around. Do not straighten it into a side-on circle and do not invent disc brakes, thick modern spokes, text or labels. True transparent alpha outside the wheel and between its spokes, no background, floor shadow, glow, white border or diagram. Realistic worn prop texture matching the input. This is a visual component only, not a technical blueprint.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-billy-tricycle-front-wheel.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-billy-tricycle-empty.png"
+      ]
+    },
+    {
+      "id": "saw-i-billy-tricycle-handlebar",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: a single independent transparent game sprite for a visible prop component. Reference image is the empty red tricycle generated from the Saw (2004) film stills. Isolate ONLY its curved handlebar assembly: the wide aged silver metal handlebar, the two short dark worn grips, the small round metal bell visible near the middle, and the short central downwards stem. Preserve this exact slightly three-quarter camera view, curvature, surface patina and relative positions. Do not include any wheel, red frame, saddle, puppet, cable, labels or extra hardware. Center the complete handlebar with a modest transparent margin. The rest of the canvas and openings must be genuine transparent alpha; no floor, background, shadow, glowing edge, white matte, painted checkerboard, diagram or multiple objects. Realistic worn metal and rubber consistent with the input, no design changes.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-billy-tricycle-handlebar.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-billy-tricycle-empty.png"
+      ]
+    },
+    {
+      "id": "saw-i-urinal",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: one individual transparent PNG set-prop sprite for Saw (2004). From this inspected film frame, extract and faithfully recreate ONLY the intact wall urinal in the extreme LEFT foreground. It is the tall old pale blue-white ceramic urinal with a thick rolled rim, a narrow rounded top, an elongated open bowl widening near the lower lip, and sickly olive-brown staining inside. Include its short upper flush pipe and the compact dark weathered flush valve directly above it, matching their visible proportions. The neighbouring broken urinal is a separate fixture and must NOT be included. Keep the intact urinal's shape, worn enamel, dark drain opening, chipped patches and restrained cold blue movie light. Show it as one complete wall-hung object from the same three-quarter front viewpoint, completing only the small outer edge cut off by the original frame. No pedestal, no floor legs, no modern stainless-steel redesign, no new hoses, no ornamental details. Exclude all tiled wall, room pipes, neighbouring fixtures, people, floor and loose objects. Genuinely transparent background, modest transparent margin around every part, opaque ceramic and fittings, no cast-shadow plane, no glow, no white matte fringe, no captions. One urinal only.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-urinal.png",
+      "referenceInputs": [
+        "lot03-bathroom-references/bathroom-ringer.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-fluorescent-light",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: one individual transparent PNG environment prop sprite for Saw (2004). Recreate and isolate ONLY one of the bathroom's hanging fluorescent light fixtures. Image 1 is a close film view: use the LARGE light on the RIGHT, not the louvred fixture entering from the left. Image 2 is a room-wide reference confirming the same type of industrial ceiling fixture. Preserve the observed long shallow rectangular folded-metal white-grey reflector hood, squared dark end caps, battered/chipped edges and TWO parallel bright fluorescent tubes underneath. Show the complete single fixture from a three-quarter view from below, with the underside and both tubes visible, matching the source proportions and cold blue-white lighting. The tubes are lit, but retain their physical opaque shape and keep any brightness inside the silhouette: no exterior light haze or painted background halo. Include only the fixture body and tubes; no ceiling, no walls, no suspension wires, no large room pipes, no people, no second fixture. One object centered with modest transparent margin on every side. Genuinely transparent background outside its crisp physical outline, no floor or shadow plane, no glow cloud, no labels, no collage. This is a static lit fixture asset, not a diagram.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-fluorescent-light.png",
+      "referenceInputs": [
+        "lot03-bathroom-references/fancaps-6371521.jpg",
+        "lot03-bathroom-references/bathroom-ringer.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-tapp-workshop-body",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: photorealistic-natural\nAsset type: individual transparent full-body character sprite for a Saw (2004) scene atlas.\nPrimary request: reconstruct Detective David Tapp (Danny Glover as he appears in Saw 2004) as one complete head-to-shoes figure. Use the actual film frame as the pose and wardrobe reference, with a faithful recognizable face.\nInput images: image 1 is the primary inspected film frame SAW_2004_17, use ONLY Tapp in the foreground on the right, and preserve his upper-body pose, face direction, jacket and hands; image 2 is a supporting inspected film production still of Tapp for facial identity, suit texture and shirt color, not a second person and not a different pose.\nSubject: mature Black man with receding close-cropped dark hair, moustache and close beard; charcoal fine-pinstripe suit jacket and matching dark trousers; pale blue/gray open-collar shirt with no necktie; watch on left wrist. He leans slightly forward, head turned alertly toward image right, holding a dark pistol low with both hands, elbows bent, weapon pointing diagonally down toward image left, matching image 1.\nReconstruction boundary: image 1 supplies the real head, torso, arms, hands, jacket and upper thighs. Only continue the cropped lower legs and feet plausibly as plain matching suit trousers and simple dark leather shoes, in a modest balanced standing stance. Do not invent equipment, badges, holsters, extra injuries or a dramatic action pose.\nStyle: cinematic natural photographic detail, realistic anatomy and mature facial proportions, slightly muted dark palette, enough soft fill to read clothing against arbitrary backgrounds.\nComposition: a single full-body figure centered in a vertical canvas, head, weapon and both shoes fully visible, generous transparent margin on every side. Preserve the upper-body pose from image 1. No environment, no other detective, no ground plane, no drop shadow.\nBackground: genuinely transparent alpha, with clean silhouette edges and no halo or floating debris.\nAvoid: text, labels, frame, watermark, collage, duplicate figure, crop, blood, muzzle flash, excessive gloss, generic younger face, extra fingers.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-tapp-workshop-body.png",
+      "referenceInputs": [
+        "refs-lot03-characters/SAW_2004_17.jpg",
+        "refs-lot03-characters/SAW_2004_Promo_1.jpg"
+      ],
+      "review": {
+        "visualInspected": true,
+        "identity": "Visage et coiffure comparés aux captures inspectées ; confirmation humaine encore requise.",
+        "pose": "Pose du haut du corps et accessoire conformes dans leur disposition générale aux captures ; proportions fines à valider.",
+        "reconstructedParts": [
+          "Jambes sous la coupe de la capture principale",
+          "Position des appuis hors champ",
+          "Chaussures et semelles",
+          "Détails fins des tissus et des doigts",
+          "Éclairage et séparation du fond"
+        ],
+        "alpha": "RGBA réel, alpha 0–254. Plus d’un million de pixels entièrement transparents. Le contenu supérieur à alpha 16 reste à l’intérieur du canevas ; quelques pixels périphériques à alpha 1–3 sont conservés sans traitement local.",
+        "correctionCount": 0,
+        "reviewStatus": "review-needed"
+      }
+    },
+    {
+      "id": "saw-i-sing-workshop-body",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: photorealistic-natural\nAsset type: individual transparent full-body character sprite for a Saw (2004) scene atlas.\nPrimary request: reconstruct Detective Steven Sing (Ken Leung as he appears in Saw 2004) as one complete head-to-shoes figure. Use the actual film frames for his recognizable face, clothing and pose.\nInput images: image 1 is the primary inspected film frame SAW_2004_33, use ONLY Sing in the foreground, preserve the forward-leaning upper-body stance and the shotgun held diagonally across his body toward lower image right. Image 2, SAW_2004_18, is a supporting film frame for facial features, muted shirt, patterned necktie, jacket construction, hands and shotgun appearance, not an alternate pose.\nSubject: adult East Asian man with short slightly uneven black hair, clean-shaven face and attentive expression. Dark charcoal field-like tailored jacket with broad notched lapels and lower flap pockets, muted gray/olive collared shirt, brown/olive patterned necktie, plain dark trousers. His right hand holds the shotgun at the grip near his chest, his left hand supports the fore-end farther toward image right; the long dark pump-action shotgun is lowered diagonally across the torso as in image 1. Preserve realistic hand anatomy and a continuous straight weapon silhouette.\nReconstruction boundary: the references show head, torso, arms, hands, jacket and upper thighs, not the lower legs or shoes. Continue only the cropped lower legs and feet plausibly as simple dark trousers and modest dark leather shoes, with a balanced, slightly bent-knee ready stance supporting the observed lean. Do not invent tactical equipment, badges, holsters or injuries.\nStyle: cinematic natural photographic detail, faithful recognizable face and normal body proportions, muted palette, subtle soft fill to make jacket folds legible.\nComposition: a single centered full-body figure on a vertical canvas. Hair, complete shotgun muzzle and butt, both hands and both shoes entirely within the canvas with clear transparent margin. The character is the sole subject. No other detective or person, no workshop furniture, no ground plane, no drop shadow.\nBackground: genuinely transparent alpha, clean contour, no halo, no edge glow, no floating particles.\nAvoid: text, labels, frame, watermark, collage, duplicate figure, crop, blood, muzzle flash, excessive gloss, generic older face, extra fingers.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-sing-workshop-body.png",
+      "referenceInputs": [
+        "refs-lot03-characters/SAW_2004_33.jpg",
+        "refs-lot03-characters/SAW_2004_18.jpg"
+      ],
+      "review": {
+        "visualInspected": true,
+        "identity": "Visage et coiffure comparés aux captures inspectées ; confirmation humaine encore requise.",
+        "pose": "Pose du haut du corps et accessoire conformes dans leur disposition générale aux captures ; proportions fines à valider.",
+        "reconstructedParts": [
+          "Jambes sous la coupe de la capture principale",
+          "Position des appuis hors champ",
+          "Chaussures et semelles",
+          "Détails fins des tissus et des doigts",
+          "Éclairage et séparation du fond"
+        ],
+        "alpha": "RGBA réel, alpha 0–254. Plus d’un million de pixels entièrement transparents. Le contenu supérieur à alpha 16 reste à l’intérieur du canevas ; quelques pixels périphériques à alpha 1–3 sont conservés sans traitement local.",
+        "correctionCount": 0,
+        "reviewStatus": "review-needed"
+      }
+    },
+    {
+      "id": "saw-i-bathroom-empty-set",
+      "batch": "lot03",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: a complete wide environment background for a 2D game, based on the provided actual Saw (2004) bathroom film frame. Make a human-free set view from this exact camera position and perspective. Remove the two people, the blood pool and all loose handheld objects, and carefully restore the dirty tiled floor and the small wall/tub areas that they obscured. Keep the room's layout, proportions, tile grid, battered blue-grey surfaces, broken ceramic patches, the intact urinal at the left foreground, the damaged ceramic fixture farther along the left wall, the toilet and cistern, the long low bathtub at the far wall, the basins partly visible at the right foreground, large dark vertical pipes, handwheel and overhead fluorescent fixtures in their exact observed locations. Retain the cold blue film lighting and deep age/water stains. Do not invent an extra door, alter the room architecture, turn it into a modern bathroom, add props or people, or move existing fixtures. Restore only the small areas hidden by the removed people and loose objects. Compose as a continuous wide cinematic background, approximately 16:9, with the original viewpoint and straight perspective; no border, title, interface, captions, blood or silhouettes. Fully opaque image with the environment filling the canvas, high-detail realistic set texture, ready to layer separate character/prop sprites in front. This is a reconstructed clean set variant, not a photograph of an unseen part of the film.",
+      "method": "built-in-imagegen",
+      "transparentBackground": false,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathroom-empty-set.png",
+      "referenceInputs": [
+        "https://wp.theringer.com/wp-content/uploads/2024/11/bathroom_trap.png-scaled.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-bathroom-phone",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: one individual transparent PNG prop sprite for the Saw (2004) game. Input image is the observed auction reference of the Motorola V60 bathroom phone, shown closed. Re-create just this exact closed phone as a high detail realistic 2D game asset, preserving the front-facing near-orthographic view with its tiny visible right side, silver rounded clamshell body, worn chrome rim, dark teardrop-shaped outer window with dull olive rectangular LCD at its top, hinge at the top, tall short-width black rubber antenna above the right side, three narrow black slots near the bottom, and the same proportions and minor scuffs. The reference is low resolution: preserve its observed shape rather than inventing screen graphics or extra keypad buttons. Isolate the complete phone, including antenna, centered and fully visible with transparent space around all sides. Genuine alpha transparency, no floor, no shadow outside the phone, no white matte, no fringe, no glow, no frame or labels. Do not copy the auction copyright caption or background. One closed phone only; no hands, no open version, no collage. Metallic highlights belong on the phone itself, never a white outline.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathroom-phone.png",
+      "referenceInputs": [
+        "https://dygtyjqp7pi0m.cloudfront.net/i/4868/7347005_1.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-bathroom-phone-cover",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one individual outer clamshell cover sprite for a 2D Saw (2004) game. Image 1 is the generated closed Motorola V60 bathroom phone, the edit target. Image 2 is the auction appearance reference. Produce ONLY its exterior front flip cover as one independent transparent sprite, as seen closed: silver rounded narrow cover with the same dark teardrop window, olive unlit outer LCD across the top of that window, worn chrome edging, three slender black slits at bottom. Remove the antenna, the top cylindrical hinge, rear housing and side buttons: these belong to other graphics. Do not depict an interior view or electronics. Preserve image 1's frontal perspective, aspect ratio, materials, lighting, scuffs and the exact positions of features on the cover; do not redesign the model. The cover must remain complete, centered with generous transparent padding and finely antialiased solid metal edges. Genuine alpha transparency outside and fully opaque material inside, with no background, floor, drop shadow, fog, halo, glow, white outline, labels, diagram, annotations or extra objects. Do not add a brand logo that is absent from the auction reference. This is a separated exterior graphic, not a mechanical construction diagram.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathroom-phone-cover.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-bathroom-phone.png",
+        "https://dygtyjqp7pi0m.cloudfront.net/i/4868/7347005_1.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-bathroom-phone-antenna",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one independent transparent game sprite, Motorola V60 exterior antenna from Saw (2004). Image 1 is the generated closed phone; image 2 is the auction appearance reference. Isolate ONLY the short thick black rubber antenna above the upper-right of the handset, including its little stepped dark collar at the bottom. Retain the same slightly rounded top, nearly cylindrical narrow rubber shaft, matte charcoal texture and subtle scuffed highlight, front-facing view with a tiny right-side perspective. No phone housing, no silver hinge, no wire or electronics, no imagined extension mechanism. Keep the antenna's observed proportions; do not make a thin telescopic metal rod or a modern antenna. One upright object, fully visible, moderate size centered in a square canvas with generous transparent padding. Genuine alpha transparency outside and opaque rubber inside, fine edge antialiasing only. No ground, cast shadow, fog, halo, glow, white matte, labels, border, watermark, extra objects or duplicate views. Preserve only the exterior appearance actually visible.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathroom-phone-antenna.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-bathroom-phone.png",
+        "https://dygtyjqp7pi0m.cloudfront.net/i/4868/7347005_1.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-toilet-cistern-lid",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one separate transparent game sprite for Saw (2004), toilet cistern lid. The provided image is the existing approved-for-review game toilet sprite. Isolate ONLY the rectangular porcelain lid that sits on top of the tall cistern, keeping its exact observed three-quarter front view, long shallow rounded rectangle, bevelled front lip, off-white grey glaze, chips, fine cracking and brown age stains. Preserve the source's shape, texture placement, perspective and aspect ratio as closely as possible. Remove the entire tank body with its heart mark, flush button, bowl, seat, pipes and feet; none of those parts belongs in this sprite. Do not depict a circular toilet seat or toilet bowl rim. The single lid should be centered and fully visible, shown in the same angle as the original uppermost piece, on a wide canvas with generous genuine transparent padding all around. Keep porcelain opaque with clean alpha edges. No background, floor, drop shadow, fog, halo, glow, white matte, extra parts, annotations, text or scale marks. Do not show any invisible underside or invented internal mechanism.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-toilet-cistern-lid.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-toilet.png"
+      ]
+    },
+    {
+      "id": "saw-i-toilet-open-cistern",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: a separate transparent state sprite for the existing Saw (2004) toilet prop. Edit the provided game sprite by removing ONLY the long rectangular porcelain lid at the very top of the cistern, leaving the tank open at the top. Keep the whole toilet, tank body with heart mark, flush button, bowl, U-shaped grey seat, support pipes, pedestal, chips, dirt, materials, camera angle, lighting, scale, pose and position exactly as in the original. The narrow newly visible opening should be dark and unobtrusive; reconstruct only the minimal inner rim, with no new internal plumbing details, water, objects or mechanism. Preserve the existing heart, cracks and surface marks. Do not remove the tank itself, change the toilet seat or separate additional pieces. Use the same portrait canvas and framing as the reference, entire toilet fully visible, empty transparent space above the now-open cistern. Genuine alpha transparency outside and opaque porcelain inside. No background, floor, cast shadow, smoke, halo, glow, white outlines, text, markings or extra objects. This is a graphical open-cistern state for a fictional game; the hidden interior is a limited reconstruction.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-toilet-open-cistern.png",
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-toilet.png"
+      ]
+    },
+    {
+      "id": "saw-i-bathroom-chain-segment",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: background-extraction. Asset type: one individual transparent chain segment sprite for the Saw (2004) bathroom scene. The supplied reference is an actual close-up showing Gordon's ankle prop at left and the dark chain resting toward the right. Re-create ONLY the small visible dark chain section to the right of the round padlock, isolated without the padlock or ankle cuff. Preserve the observed low side camera angle, short irregular resting curve, broad elongated oval links, alternate orientations, blackened dull steel, scattered rusty dark-brown wear and faint cool reflected light. Limit the image to the few visible links; do not extend it into a long chain or add a fastening. Keep the segment naturally horizontal, entirely inside a wide canvas with transparent padding. Do not copy the ankle, person, skin, clothing, cuff, padlock, floor, caption or watermark. One exterior visual object only, no dimensions or fabrication detail. Genuine alpha transparency in every gap and outside the links, opaque metal, clean antialiased edges, no cast shadow, no fog, glow, white outline or extra parts. Fine hidden link junctions remain a restrained visual reconstruction; preserve the visible shape rather than inventing additional details.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-bathroom-chain-segment.png",
+      "referenceInputs": [
+        "https://nbg1.your-objectstorage.com/yourprops/uploads/images/202503/img_lg_67e1849ef2f6e4-04150032.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-gordon-ankle-cuff",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one individual transparent PNG sprite for the Saw (2004) game Jigsaw Mastermind. Input image 1 is the actual film close-up of Dr. Gordon's ankle prop: preserve the visible exterior design, weathering and perspective. Input image 2 is a collector photograph of the prop in a mirrored display case: use only the foreground cuff to clarify the broad curved silhouette; reflected duplicates are not extra parts. Primary request: isolate only Gordon's empty ankle cuff, with the human ankle removed. Keep its wide plain curved metal band, irregular worn grey metal surface, small visible hinge detail, and the same slightly diagonal three-quarter angle as image 1. Represent the complete single cuff alone, without the chain, padlock, person, foot, skin, keys, labels, display case or floor. Do not add ornate medieval features, spikes, rivet rows, extra straps or unseen machinery. The inner empty space should read naturally; any hidden surface is a restrained visual reconstruction, not a technical design. Frame the whole object centered with modest transparent padding and no clipping. Photorealistic painted game-prop rendering matching the movie material, sharp clearly opaque metal surface, genuine alpha transparency around the object and through the empty cuff opening. Clean cutout edges, no white or blue halo, no glowing outline, no translucent metal, no cast shadow, no gradient background, no checkerboard painted into the image, no text or watermark. One cuff only, one view only.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-gordon-ankle-cuff.png",
+      "referenceInputs": [
+        "https://nbg1.your-objectstorage.com/yourprops/uploads/images/202503/img_lg_67e1849ef2f6e4-04150032.jpg",
+        "https://nbg1.your-objectstorage.com/yourprops/uploads/images/202503/img_lg_67e1849ecbde02-11517627.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-gordon-padlock",
+      "batch": "lot04",
+      "attempt": 1,
+      "prompt": "Use case: precise-object-edit. Asset type: one individual transparent PNG game sprite for Jigsaw Mastermind, Saw (2004). Input image 1 is the actual film close-up of Dr. Gordon's ankle prop: reproduce ONLY the round padlock visible in the foreground. Input image 2 is a collector photograph: use the front round padlocks only to clarify the U-shaped shackle; ignore mirrored duplicates, display case, keys and labels. Primary request: isolate one complete CLOSED round silver-grey padlock with the same modest three-quarter tilt as the film close-up. The round flat metal face has a narrow black diagonal strip masking the brand, as in image 1. Preserve the circular body proportions, restrained worn metal finish, and plain rounded U-shaped metal shackle. No visible brand name or added lettering. The small areas obscured by the cuff in the film may be visually completed conservatively; do not redesign the lock. Absolutely no ankle cuff, chain, ring from the cuff, human anatomy, hands, keys, key tags or extra accessories. One lock, one view, centered with generous transparent padding, full shackle and body entirely inside the frame. Photorealistic painted game-prop rendering, sharp clearly opaque metal surface with subtle natural highlights. Genuine alpha transparency outside the lock and through the opening of the U-shaped shackle. Clean silhouette with no white or blue halo, no glowing outline, no translucent object, no shadow below the object, no floor, no display stand, no painted checkerboard, no background and no watermark.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated",
+      "selected": true,
+      "savedFile": "public/film-assets/saw-i/saw-i-gordon-padlock.png",
+      "referenceInputs": [
+        "https://nbg1.your-objectstorage.com/yourprops/uploads/images/202503/img_lg_67e1849ef2f6e4-04150032.jpg",
+        "https://nbg1.your-objectstorage.com/yourprops/uploads/images/202503/img_lg_67e1849ecbde02-11517627.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-adam-seated",
+      "batch": "lot04-quality",
+      "attempt": 2,
+      "prompt": "Use case: background-extraction / precise-object-edit. Edit target: the supplied PNG of Adam seated, 1182 × 1330, with existing alpha. Make only a very small edge-cleanup edit. Remove the stray WHITE MATTE/white background remnants protruding OUTSIDE the shirt silhouette, especially along the shoulder and outer short sleeve on the LEFT SIDE OF THE IMAGE, and remove isolated blue/cyan/color fringe pixels outside the subject. Preserve the actual white T-shirt fabric, its seams and wrinkles. Preserve the person's identity, face, hair, head tilt, gaze, pose, anatomy, hands, bare foot, jeans, colors, illumination, scale, framing, position and every interior detail exactly as supplied. Do not straighten his head, change his body or clothes, add limbs, crop or zoom. Clean edge colors should continue the adjoining real cloth/skin/hair colors with a narrow natural antialias, without a white/blue glow or hard black border. Keep the same transparent canvas; all empty area outside the real silhouette must be genuine fully transparent alpha. No floor, shadow, set, labels, checkerboard pixels or backdrop. Deliver this same sprite with only the external matte residue removed.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated-not-selected",
+      "selected": false,
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-adam-seated.png"
+      ],
+      "reason": "Pose/composition very similar. Some fine cloth/skin texture changes. Raw RGB fringe still present at very low alpha. No obvious white edge observed on either browser background at tested dimensions; no improvement established."
+    },
+    {
+      "id": "saw-i-recorder-speaker-cover",
+      "batch": "lot04-quality",
+      "attempt": 2,
+      "prompt": "Use case: background-extraction / precise-object-edit. Edit target: the supplied 1254 × 1254 PNG of the silver RN-305 recorder speaker panel, with existing alpha. Make only a very small edge-cleanup edit. Remove the stray WHITE MATTE/white background remnants protruding above the TOP OUTER EDGE of the panel and any detached light/color pixels outside its silhouette. Preserve the legitimate curved silver upper bevel, the little rounded raised corners, the recessed horizontal slot, every perforation and their exact grid, metal surface texture, scratches, wear, shape, scale, position, dimensions, perspective, illumination and material colors. Preserve every interior pixel/detail as closely as possible; do not redesign, re-render, rescale, rotate or change the hole pattern. The top border should be a smooth metal edge with natural narrow antialias and no extra white rim. Keep genuine fully transparent alpha around the object and existing dark perforations unchanged. No new backdrop, drop shadow, glow, frame, text, logo or checkerboard pixels. Deliver the same panel sprite with only external matte contamination removed.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated-not-selected",
+      "selected": false,
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-recorder-speaker-cover.png"
+      ],
+      "reason": "Grid and outer shape very similar; patina changes slightly. Most white speckles outside upper edge have alpha 1–4/255 in source and edit. The edit has more residual near-zero-alpha pixels. Neither shows a detached white strip in tested browser views. Reject edit."
+    },
+    {
+      "id": "saw-i-bathroom-phone",
+      "batch": "lot04-quality",
+      "attempt": 2,
+      "prompt": "Use case: background-extraction. Edit target: the supplied PNG of one CLOSED Motorola V60-style silver flip telephone, including its black aerial, LCD window and black shield-shaped face. It currently has an unwanted diffuse GREY GLOW/AURA behind and around the object. Remove that entire grey surrounding halo/background to real transparent alpha. Keep only the physical telephone, exactly as supplied: preserve its closed state, front view, silhouette, proportions, position, size, black aerial, metal hinge, every mark, scratch, dark window and the three lower slots, without redesign or repainting. Preserve metallic highlights ON the telephone. Outside the actual hard object silhouette there must be fully transparent alpha, with at most a very narrow natural antialias at its edge, and no broad feathering. Do not retain grey aura, shadow, smoke, checkerboard pixels, tabletop or background. Do not add a logo, text, accessory or surface. No rescaling, no rotation, no cropping and no change of illumination. Return the same single phone cutout with a genuinely transparent clean background.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated-not-selected",
+      "selected": false,
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-bathroom-phone.png"
+      ],
+      "reason": "The apparent broad grey halo resides in masked RGB; sampled halo positions (100,800),(150,800),(190,800),(850,800),(950,800) are all alpha zero in source. Neither source nor edit shows a broad halo in Chromium at 620 px image height on dark/light backgrounds. Edit changes hinge/antenna wear slightly. Keep original."
+    },
+    {
+      "id": "saw-i-gordon-ankle-cuff",
+      "batch": "lot04-quality",
+      "attempt": 2,
+      "prompt": "Use case: background-extraction. Edit the attached generated ankle-cuff sprite only to clean the transparency. Keep every detail of the cuff unchanged: shape, curved band, hinge, ring, camera angle, framing, colors, weathering and lighting. Make the metal completely opaque: solid interior pixels should have alpha 255, never 252 or 253. Outside the actual object silhouette set alpha exactly 0; remove isolated low-alpha specks and residual colored fringe around the object. Preserve true transparency through the empty cuff opening. Use only a narrow normal anti-aliased boundary along the silhouette, without a glow, shadow, broad soft edge or hazy pixels. Do not add a background, checkerboard, text, anatomy, chain, lock or any other item. Output the same single cuff as a clean transparent PNG.",
+      "method": "built-in-imagegen",
+      "transparentBackground": true,
+      "result": "generated-not-selected",
+      "selected": false,
+      "referenceInputs": [
+        "public/film-assets/saw-i/saw-i-gordon-ankle-cuff.png"
+      ],
+      "reason": "The alpha-cleanup request changed the metal surface into a visibly hammered, patterned texture. That material change was not requested and reduced fidelity to the source photograph. The original sprite was retained; no further generation or pixel editing was performed."
     }
   ]
 }
