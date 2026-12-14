@@ -94,6 +94,169 @@
       "reference": "exec-a40dbf60-e882-48b4-b9b1-a2d905f7faad.png",
       "result": "generated",
       "adoptedAs": "saw-i-hacksaw-wingnut"
+    },
+    {
+      "id": "saw-i-tape-recorder",
+      "batch": "lot02",
+      "prompt": "Use case: precise-object-edit. Asset type: a single transparent game prop sprite for Saw (2004). Image 1 is the actual hero Panasonic RN-305 prop photograph from Premiere Props; use it as the primary shape/material reference. Isolate and faithfully recreate that ONE complete recorder including its black wrist lanyard. Match the squat tall silver rectangular rounded body, upper dark oval cassette window with blue cassette visible, scratched blank patch across the top where the branding was removed, small RN-305 marking, vertical VAS text, tiny right-side circular indicator, many precise small circular holes in the lower speaker grille, dark buttons across the top, and the black lanyard drooping from the upper right. Preserve its near-frontal source viewing angle, proportions, bezel and wear; no invented display screen or modern buttons. Realistic high resolution game sprite, neutral soft lighting, complete object with 10 percent empty transparent padding. This is an inert visual prop. No backdrop, hand, room, text captions, extra object, floor, shadow outside the silhouette, halo, glow or watermark; real transparent alpha outside the object.",
+      "reference": "recorder-icollector.jpg",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "generated",
+      "adoptedAs": "saw-i-tape-recorder"
+    },
+    {
+      "id": "saw-i-recorder-cassette-door",
+      "batch": "lot02",
+      "prompt": "Use case: precise-object-edit. Asset type: one individual modular game prop image from the Saw (2004) hero recorder. The source photograph is the actual silver RN-305 prop; make ONLY the closed upper front cassette-door panel as a separate graphic sprite, preserving the visible shape and near-frontal source angle. It is the large silver rounded rectangular hinged panel occupying the upper half, including the elongated dark cassette window, the visible blue strip inside the window, the scratched blank silver brand patch at its top, small RN-305 label bottom left, vertical VAS text and indicator. Retain the same surface wear and proportions as this source. Nothing behind or surrounding this panel: no body, no speaker grille, no cord, no top buttons, no interior mechanism or exploded diagram. One complete standalone visual piece centered with 12 percent fully transparent padding. Neutral realistic material lighting, no floor, room, shadows outside the silhouette, glow, halo, watermark or added caption. Actual transparent alpha.",
+      "reference": "recorder-icollector.jpg",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "superseded-for-cleanup"
+    },
+    {
+      "id": "saw-i-recorder-cassette-door-cleanup",
+      "batch": "lot02",
+      "prompt": "Use case: text-localization. Edit target is image 1, the isolated RN-305 cassette door game sprite. Reference image 2 shows the actual movie prop. Preserve image 1's exact shape, scale, angle, metal wear, silhouette, window, indicator and RN-305 label. Correct ONLY the small printed labels to match reference image 2: the vertical narrow black text beside the indicator must read exactly VOICE ACTIVATED SYSTEM (delete the invented word RECORDING). The smaller white letters in the blue strip below FP must read exactly MINI CASSETTE, in the same vertical orientation; delete NORMAL POSITION. Keep the existing FP arrow and VAS mark in place. No additional caption or text, no redesign, no background. Preserve actual alpha and remove any tiny colored fringe outside the door. Output the same single door with transparent padding.",
+      "reference": "saw-i-recorder-cassette-door initial generated candidate",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "generated",
+      "adoptedAs": "saw-i-recorder-cassette-door",
+      "remainingLimit": "Calque visuel indépendant du volet fermé. Inscription corrigée à partir de la référence. Raccords, occultation et géométrie d'assemblage à valider avant animation."
+    },
+    {
+      "id": "saw-i-recorder-lanyard",
+      "batch": "lot02",
+      "prompt": "Use case: precise-object-edit. Asset type: one individual modular game prop image from the Saw (2004) hero recorder. The supplied photo is the visual reference. Isolate ONLY the black wrist lanyard visible at the recorder's right side, as one complete loop of black woven cord in the same naturally drooping elongated loop orientation. Preserve thin rope thickness, slight braided texture, small fastening loop at its top and curve seen in the photograph. Reconstruct only the tiny cord portions hidden by the recorder to make the loop continuous, without adding any other attachment. No recorder, hand, metal part, labels or extra cords. Realistic material detail, entire cord visible, centered with generous empty padding, no floor or backdrop, no external shadow or halo. Real transparent background.",
+      "reference": "recorder-icollector.jpg",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "superseded-for-cleanup"
+    },
+    {
+      "id": "saw-i-recorder-lanyard-cleanup",
+      "batch": "lot02",
+      "prompt": "Use case: background-extraction. Edit target: the supplied black woven wrist lanyard game sprite. Change ONLY the alpha background. Preserve the existing lanyard geometry, loop shape, texture, dimensions, pose and position exactly. Remove ALL gray haze, glow, gradient, surrounding shadow, colored fringe and fog both around the cord and inside its loop. Every pixel outside the actual woven cord silhouette must become fully transparent alpha 0. No cast shadow, no outline. Keep the fine solid woven fibers readable and intact. Do not redesign, darken, thicken, blur or crop the cord. Keep the entire object and generous transparent margins. Output a single clean transparent PNG game sprite.",
+      "reference": "saw-i-recorder-lanyard initial generated candidate",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "generated",
+      "adoptedAs": "saw-i-recorder-lanyard",
+      "remainingLimit": "Cordon isolé ; continuité des portions cachées reconstruite. Pose d'inspection distincte de la courbe exacte attachée au boîtier. Ce calque n'est pas encore un rig. Le rendu est contrôlé sur les fonds clair et sombre ; le contour reste à valider artistiquement."
+    },
+    {
+      "id": "saw-i-recorder-speaker-cover",
+      "batch": "lot02",
+      "prompt": "Use case: precise-object-edit. Asset type: single transparent modular game prop sprite for Saw (2004), based on Image 1 showing the actual RN-305 movie recorder. Produce ONLY its lower front silver speaker-cover panel, isolated as one thin rounded rectangular visual piece. Match the panel's shape and near-frontal source angle, dense regular grid of tiny round perforations, large dark circular speaker impression visible beneath the grille, small molded recessed horizontal strip above the perforations, worn light silver finish and fine scratches. Preserve observed width-to-height proportions. Remove all the upper cassette section, top controls, lanyard and other device parts. No diagram, internal mechanism or annotations. The full panel must fit inside the canvas with 12 percent empty transparent padding, detailed realistic material lighting consistent with the source, no background, floor, external shadow, halo, glow or watermark. True transparent alpha.",
+      "reference": "recorder-icollector.jpg",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "superseded-for-cleanup"
+    },
+    {
+      "id": "saw-i-recorder-speaker-cover-cleanup",
+      "batch": "lot02",
+      "prompt": "Use case: background-extraction. Edit ONLY the outline cleanup and alpha background of the supplied silver speaker-cover panel. Keep its exact geometry, camera angle, grid of holes, material, scratches, lighting and composition unchanged. Remove the stray white ragged flecks sticking above the top edge, and every pale or colored fringe beyond the actual panel's silhouette. The top must have the clean continuous thin molded metal lip already present, without fuzzy fibers or scraps. Every pixel outside the actual panel must be fully transparent alpha 0. No glow, cast shadow or gray mist. Do not remove the tiny grille holes or dark speaker, do not thicken or redesign the panel. Keep full object and existing empty transparent margins.",
+      "reference": "saw-i-recorder-speaker-cover initial generated candidate",
+      "referenceIds": [
+        "icollector-recorder-2004"
+      ],
+      "result": "generated",
+      "adoptedAs": "saw-i-recorder-speaker-cover",
+      "remainingLimit": "Façade perforée isolée d'après la photographie. La densité de grille et les détails de surface sont reconstruits ; superposition et échelle non validées. Une fine frange claire persiste sur le bord supérieur malgré la retouche Imagegen ; nettoyage de contour encore nécessaire."
+    },
+    {
+      "id": "saw-i-toilet",
+      "batch": "lot02",
+      "prompt": "Use case: precise-object-edit. Asset type: a single transparent environment prop sprite for the Saw (2004) game. Supplied Image 1 is the actual bathroom movie still used as reference. Recreate ONLY the old toilet visible at the left of the frame, as one complete isolated detailed game sprite. Faithfully match this particular toilet, including the narrow rectangular dirty off-white rear cistern with the small hand-drawn heart on its front, the worn gray seat, the round open dark bowl and stained narrow pedestal. Preserve the observed frontal three-quarter camera view and the aged material shape, and reconstruct only the small missing floor-contact edge so the prop is complete. Neutral low-contrast lighting for a sprite removes the blue film tint while keeping gray/white enamel, brown grime and black recesses. Keep the whole toilet including tank and foot inside the canvas, generous transparent margins. No actor, body, injury, blood, wall, floor, pipes, chain, labels, extra objects, shadow outside the silhouette, halo, glow or watermark. One individual object, no sheet, actual transparent alpha.",
+      "reference": "bathroom-adam-looper.jpg",
+      "referenceIds": [
+        "looper-bathroom-2004"
+      ],
+      "result": "generated",
+      "adoptedAs": "saw-i-toilet"
+    },
+    {
+      "id": "saw-i-adam-portrait",
+      "prompt": "Use case: identity-preserve. Asset type: one individual transparent dossier portrait sprite for the game, Adam Stanheight as portrayed by Leigh Whannell in Saw (2004). Input image is the observed actual 2004 film still, used as the facial identity, hair and visible costume reference. Produce a faithful detailed cinematic portrait of this adult man from the complete top of his head to the upper chest, keeping his narrow youthful face, damp messy short dark brown hair falling over his forehead, straight nose, pale complexion, slight stubble, white crew-neck undershirt and open dark charcoal shirt with thin pale vertical stripes. Match the reference head tilt and slightly downward gaze with a subdued wary expression and closed mouth. Preserve the 2004 appearance, not the actor's current age. Remove the tiled background and the strong blue film color cast; use soft neutral cool lighting with readable facial features. Portrait is neutral and intact, without visible injury or equipment. Only reconstruct the small shoulder edges needed for a standalone portrait; no full body. Keep the entire head, hair and shoulders inside the image with generous transparent padding. Torso ends cleanly at upper chest. Realistic material and skin detail consistent with cinematic game portraits. No frame, words, labels, watermark, background, floor, glow, outside shadow or painted checkerboard. Actual transparent alpha outside the person.",
+      "output": "exec-783f926a-1bc0-41e4-815b-a9520f5ab4db.png",
+      "result": "superseded-for-margin-and-fringe-cleanup",
+      "batch": "lot02",
+      "references": [
+        "adam-saw2004.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-adam-portrait-cleanup-1",
+      "prompt": "Use case: background-extraction. Edit the supplied Adam Stanheight portrait game sprite only to clean the silhouette, preserve its face, pose, hairstyle, colors, wardrobe, detail and likeness. Remove the stray blue and red fringe pixels around the shoulders, ear and bottom edge; remove all detached stray pixels outside the subject. Make the bottom upper-chest crop a clean smooth edge, while preserving the shirt and t-shirt. Fully retain the existing head and hair, with no crop through hair. Keep this same portrait at a slightly smaller scale with a broad transparent empty margin all around (at least 12 percent), including above the hair and below the chest edge. The background must be truly alpha 0: no glow, halo, mist, floor, shadow, black backdrop or checkerboard. Do not redesign any facial feature or clothing; this is a sprite silhouette cleanup only.",
+      "output": "exec-6374598e-a332-456c-aa4d-dd246fb8a2a9.png",
+      "result": "superseded-for-bottom-edge-cleanup",
+      "batch": "lot02",
+      "references": [
+        "exec-783f926a-1bc0-41e4-815b-a9520f5ab4db.png"
+      ]
+    },
+    {
+      "id": "saw-i-adam-portrait-cleanup-2",
+      "prompt": "Use case: background-extraction. Targeted pixel-artifact cleanup of this existing realistic Adam Stanheight portrait. Preserve face, expression, hair, clothing and pose. Erase the entire ragged white and blue strip directly UNDER the flat horizontal bottom edge of his chest. That strip and the tiny isolated pixels below it are unwanted background remnants, not part of his shirt. The portrait must stop exactly at the clean horizontal chest line with completely transparent empty space below. Also remove the red fringe at the outer ear and blue fringe at the outer shoulder, replacing only edge pixels with natural local subject colors. Keep the large existing transparent margins and all intact hair. Everything outside the one clean portrait silhouette must be transparent alpha 0. No other change, no new shading, no vignette or shadow.",
+      "output": "exec-83f8085d-09a9-49f5-b8d2-7c979eb5d23f.png",
+      "result": "generated",
+      "adoptedAs": "saw-i-adam-portrait",
+      "batch": "lot02",
+      "references": [
+        "exec-6374598e-a332-456c-aa4d-dd246fb8a2a9.png"
+      ]
+    },
+    {
+      "id": "saw-i-gordon-portrait",
+      "prompt": "Use case: identity-preserve. Asset type: one individual transparent dossier portrait sprite for the game, Dr Lawrence Gordon as portrayed by Cary Elwes in Saw (2004). The supplied low-resolution actual 2004 film still is the identity, hair and visible costume reference. Faithfully reconstruct a realistic cinematic portrait from the complete top of his head to the upper chest. Preserve his adult face in 2004, broad forehead, side-parted floppy dark-blond/light-brown hair swept across forehead, light eyebrows, clean-shaven cheeks, worried alert eyes and plain medium-blue collared button-up shirt with the open collar as seen in the still. Keep the same slight three-quarter face toward the left of the picture, with a neutral tense expression and closed mouth. Remove the tiled room, surrounding objects and heavy cyan movie cast; illuminate naturally with soft neutral cool light. A neutral uninjured dossier portrait, no equipment or other people. No invented full body. Keep all head, hair and both shoulders fully inside the canvas with a generous 12 percent empty transparent border; end torso neatly below upper chest. Match real facial proportions, avoid idealizing or changing age. No glow, colored outline, outside shadow, backdrop, label, watermark, text, frame or painted checkerboard. Actual transparent alpha outside the portrait.",
+      "output": "exec-713dca2c-f6ab-4df3-ac69-ad91a61b9c7f.png",
+      "result": "superseded-for-cheek-and-fringe-cleanup",
+      "batch": "lot02",
+      "references": [
+        "gordon-saw2004.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-gordon-portrait-cleanup",
+      "prompt": "Use case: precise-object-edit. Make only two cleanup changes to this Lawrence Gordon game portrait: (1) remove the small reddish abrasion from the right side of the displayed face so his cheek is intact natural skin matching the neighboring skin, (2) remove every bright blue, red, white or cyan fringe and detached pixel outside the person so the silhouette is clean. Keep facial likeness, head angle, hair, eyes, blue collared shirt, expression and realistic detail otherwise unchanged. The portrait must have a generous empty transparent margin all around. Keep the hair fully inside the image. Finish the lower torso crop as a clean smooth horizontal edge, with no pixels or debris below it. Use true transparent alpha outside the person, including below the straight chest edge. No glow, haze, mist, black fill, painted checkerboard or new shadow. This is a neutral dossier portrait.",
+      "output": "exec-72844581-e538-4b4c-8855-1f2de0937909.png",
+      "result": "generated",
+      "adoptedAs": "saw-i-gordon-portrait",
+      "batch": "lot02",
+      "references": [
+        "exec-713dca2c-f6ab-4df3-ac69-ad91a61b9c7f.png"
+      ]
+    },
+    {
+      "id": "saw-i-adam-seated",
+      "prompt": "Use case: identity-preserve. Asset type: a single individual full-character pose sprite for a Saw (2004) game. Input 1 is the film still that defines the EXACT seated pose and visible clothing; Input 2 is a closer film still only to clarify the same actor's facial identity. Isolate ONLY Adam Stanheight as portrayed by Leigh Whannell from input 1, completely remove the bathroom, bath, pipes, tiled floor, toilet, chains and loose objects. Preserve his leaning seated pose precisely: torso three-quarter facing left, pale plain white short-sleeve crew-neck t-shirt, faded dark blue jeans with wrinkled loose legs, one hand resting near his thigh, the other braced behind him on the original bath edge but with bath removed. Keep visible bare foot and the direction/spacing of both legs as observed, reproduce only the visible pose rather than standing him up. His complete head, hands, jeans and visible feet must all fit inside the canvas; reconstruct only the smallest unshown foot edge if needed. Neutral uninjured appearance, no wound or blood, no visible restraint. Match youthful adult face, short damp tousled dark brown hair, wary expression from the source. Detailed realistic cinematic sprite, softly lit neutral cool light instead of the heavy blue room cast. The support is invisible: no stool, bathtub, floor, cast shadow, halo, glow or background. One character only, no collage, no text, label, border or watermark. Center the complete pose with 12 percent genuine transparent padding on every edge, true transparent alpha outside the subject.",
+      "output": "exec-e497901d-586d-4784-bd5f-4c95c813b366.png",
+      "result": "generated",
+      "adoptedAs": "saw-i-adam-seated",
+      "batch": "lot02",
+      "references": [
+        "bathroom-adam-looper.jpg",
+        "recorder-slashfilm.jpg"
+      ]
+    },
+    {
+      "id": "saw-i-adam-seated-edge-cleanup",
+      "prompt": "Use case: background-extraction. This is a VERY TARGETED cleanup of the supplied existing transparent Adam seated sprite, not a new character generation. The pose, facial likeness, hair, head angle, anatomy, hands, feet, clothing, folds, colors, scale and position MUST stay unchanged. Remove the obvious unwanted white/blue fringe OUTSIDE the shirt silhouette: the white clump just outside the image-left shoulder near the neck, the white ragged strip outside the image-left upper sleeve, the white edge along the upper shoulder line, and the blue remnants in the narrow gap between the image-left arm and torso. Those are leftover background pixels, not fabric. Carefully erase only these exterior remnants so the t-shirt and sleeve have a clean natural contour with fully transparent pixels immediately beyond it. Also erase any detached blue/white pixels elsewhere outside the character. Preserve the actual shirt including its natural off-white color and hems; do not make the shirt transparent or crop body parts. Keep the existing transparent background and all empty padding. No outline, glow, halo, shadows, floor, mask preview or checkerboard. Output the exact same seated character, now cleanly isolated with true alpha 0 outside its silhouette.",
+      "output": "exec-4ebc4b6b-a3cb-4241-99e1-361fd2fd06a6.png",
+      "result": "not-adopted-white-sleeve-fringe-remains",
+      "retainedAssetSha256": "009dc1c1ebfa4f09537b7f4cd26bd5f952f24ad7b8e73536df1d5c21a88639a1",
+      "batch": "lot02",
+      "references": [
+        "saw-i-adam-seated.png"
+      ]
     }
   ]
 }

@@ -1,10 +1,10 @@
 # Références visuelles des assets — Saw I et Saw II
 
-**Consultation : 14 décembre 2026.** Ce registre consigne huit sources et les limites de leur utilisation pour le chantier de sprites individuels. Il complète le [registre de franchise](REFERENCES_FRANCHISE.md) et le [suivi film par film](ASSET_BACKLOG_FILMS.md).
+**Consultation : 14 décembre 2026.** Ce registre consigne les sources des lots 01 et 02 et les limites de leur utilisation pour le chantier de sprites individuels. Il complète le [registre de franchise](REFERENCES_FRANCHISE.md) et le [suivi film par film](ASSET_BACKLOG_FILMS.md).
 
 Les identifiants ci-dessous peuvent être associés aux entrées du [manifeste des assets](film-assets-manifest.json). Une source identifiée, une image inspectée et un sprite validé sont trois états distincts. Aucune entrée de ce document ne certifie une reproduction intégrale 1:1. Les fichiers générés conservent leur révision ouverte tant que leurs proportions, détails visibles et variantes n'ont pas été confrontés à une référence suffisante.
 
-Ce document fournit des liens ; il ne redistribue aucune photographie externe. Les observations portent sur le rendu graphique des accessoires et personnages.
+Ce document fournit des liens ; il ne redistribue aucune photographie externe. Les observations portent sur le rendu graphique des accessoires et personnages. Les sources complémentaires du lot 02 sont consignées en fin de document.
 
 ## Index
 
@@ -18,6 +18,9 @@ Ce document fournit des liens ; il ne redistribue aucune photographie externe. L
 | `yourprops-rn305-replica` | Saw (2004), attribution du collectionneur | Secondaire ; réplique déclarée | Fiche repérée ; modèle proposé à confirmer par une capture |
 | `beddor-billy-candidate` | Saw (2004), légende de la page | Secondaire ; illustration d'un entretien | URL image confirmée ; pixels non inspectés |
 | `moviemistakes-clock-candidate` | Saw (2004) | Secondaire ; capture annotée par un contributeur | URL image confirmée ; pixels non inspectés |
+| `icollector-recorder-2004` | Saw (2004), attribution du vendeur | Primaire pour l'objet mis en vente et sa provenance annoncée | Fiche et photographie inspectées ; vue complète et calques visuels |
+| `looper-bathroom-2004` | Saw (2004) | Secondaire ; capture créditée Lions Gate Films | Capture inspectée ; toilettes et pose assise d'Adam |
+| `slashfilm-adam-recorder` | Saw (2004) | Secondaire ; capture du film | Capture inspectée ; visage d'Adam et silhouette du magnétophone |
 
 ## propstore-rbt-2004
 
@@ -63,6 +66,8 @@ Ce document fournit des liens ; il ne redistribue aucune photographie externe. L
 | John à l'hôpital | [saw_14.jpg](https://www.filmsite.org/scariest/saw_14.jpg) | Gros plan allongé, cheveux clairsemés, t-shirt blanc. |
 | John debout | [saw26.jpg](https://www.filmsite.org/covers/saw26.jpg) | Buste incliné, t-shirt taché, lumière bleue. |
 | John à la porte | [saw29.jpg](https://www.filmsite.org/covers/saw29.jpg) | Silhouette éloignée dans une porte verte. |
+| Lawrence Gordon, lot 02 | [saw2.jpg](https://www.filmsite.org/covers/saw2.jpg) | Visage de trois quarts, cheveux clairs séparés sur le côté, chemise bleue. |
+| Adam Stanheight, lot 02 | [saw3.jpg](https://www.filmsite.org/covers/saw3.jpg) | Cheveux sombres humides, surchemise sombre rayée et t-shirt blanc. |
 
 **Limites :** captures affichées à 160 px de large ; détails fins, parties cachées, dos du téléviseur et corps entiers non documentés. Les dominantes d'éclairage ne prouvent pas la couleur physique des matériaux. Une génération haute résolution reste une reconstruction.
 
@@ -129,3 +134,34 @@ Ce document fournit des liens ; il ne redistribue aucune photographie externe. L
 Associer chaque nouvel asset à son ID source, au plan effectivement consulté et aux détails encore reconstruits. Les silhouettes visibles peuvent guider la génération ; un angle caché ou un costume hors cadre doit rester signalé dans la fiche de production. Une augmentation de résolution, un détourage réussi ou un contrôle technique du PNG ne certifie pas la fidélité au film.
 
 Pour ce lot, les bases visuelles inspectées concernent la microcassette, le téléviseur vu de face, les portraits d'Amanda et Billy, le portrait de John à l'hôpital et la scie de Gordon. Le manifeste fait foi pour leur état de production et leur raccordement au jeu.
+
+## icollector-recorder-2004
+
+**Sujet :** magnétophone RN-305 attribué à Saw par la vente Premiere Props de 2007.
+
+- [Fiche de vente — Hero Mini-Casette Recorder](https://www.icollector.com/SAW-Hero-Mini-Casette-Recorder-Movie-Props_i7287258)
+- [Photographie de l'accessoire inspectée, 500 × 500](https://dygtyjqp7pi0m.cloudfront.net/i/4868/7287258_1.jpg)
+
+**Observations :** boîtier argenté, fenêtre de cassette sombre avec bande bleue, marquage RN-305, grille basse perforée, cordon noir à droite et zone supérieure usée. La fiche du vendeur indique que la marque a été retirée pour le tournage.
+
+**Utilisation :** vue complète et trois calques graphiques séparés — volet de cassette, façade de haut-parleur et dragonne. Le dos, les surfaces occultées et la géométrie d'assemblage ne sont pas documentés. Les pièces ne constituent pas encore un rig validé ; le cordon occulté est partiellement reconstruit. Les formes sont guidées par cette photographie, sans certification de correspondance à chaque plan du film.
+
+## looper-bathroom-2004
+
+**Sujet :** sanitaires et Adam assis dans la salle de bains de Saw (2004).
+
+- [Page d'origine — The Ending Of Saw Explained](https://www.looper.com/1721057/saw-movie-ending-explained/)
+- [Capture inspectée, 780 × 438](https://www.looper.com/img/gallery/the-ending-of-saw-finally-explained/what-does-the-ending-mean-for-adam-1732308120.jpg)
+
+**Observations :** toilettes claires très dégradées à gauche, marque en cœur sur le réservoir, siège gris et pied étroit ; Adam à droite porte un t-shirt blanc, un jean et a les pieds nus. Le site attribue la capture à Lions Gate Films.
+
+**Utilisation et limites :** les toilettes sont isolées pour l'inspection ; leur petit format dans la capture ne documente pas chaque fissure, ni le dos. La neutralisation de la dominante bleue et les détails de surface sont reconstruits. La pose assise d'Adam, si retenue au manifeste, reste une image fixe avec une partie du bord du pied à compléter. Le plan ne valide pas une baignoire entière ni toutes les pièces du réservoir.
+
+## slashfilm-adam-recorder
+
+**Sujet :** Adam avec le magnétophone dans Saw (2004).
+
+- [Page d'origine — The Entire Saw Timeline Explained](https://www.slashfilm.com/739061/the-entire-saw-timeline-explained/)
+- [Capture inspectée, 780 × 438](https://www.slashfilm.com/img/gallery/the-entire-saw-timeline-explained/saw-1693326652.jpg)
+
+**Observations :** visage d'Adam, cheveux sombres humides, t-shirt blanc et petit magnétophone argenté avec cordon. La capture complète la référence de la pose assise pour l'identité faciale. Elle a aussi servi à comparer le portrait terminé, sans constituer son entrée initiale de génération. Le magnétophone est occulté par la main et ne documente pas ses pièces ; la photographie de vente reste la référence de ces calques. Aucun timecode ou détail d'édition supplémentaire n'a été établi.

@@ -93,4 +93,84 @@ describe('Film asset inspection in the theatre', () => {
     expect(screen.queryByRole('status')).toBeNull();
     expect(screen.getByRole('button', { name: 'Agrandir l’aperçu' })).toBeTruthy();
   });
+
+  it('opens the requested piece with its collection, moves focus and can reopen the same request after browsing', () => {
+    const returnToScene = vi.fn();
+    const { rerender } = render(<FilmAssetInspector testId="first"
+      inspectionRequest={{ assetId: 'hand', requestId: 1 }} onReturnToScene={returnToScene} />);
+
+    expect((screen.getByRole('combobox', { name: 'Collection' }) as HTMLSelectElement).value).toBe('mask');
+    expect(screen.getByRole('button', { name: /^Pièces/ }).getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByRole('img', { name: 'L’aiguille' })).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'L’aiguille' }));
+    fireEvent.change(screen.getByRole('combobox', { name: 'Collection' }), { target: { value: 'recorder' } });
+    fireEvent.change(screen.getByRole('combobox', { name: 'Collection' }), { target: { value: 'mask' } });
+    expect(screen.getByRole('img', { name: 'Le masque complet' })).toBeTruthy();
+
+    rerender(<FilmAssetInspector testId="first"
+      inspectionRequest={{ assetId: 'hand', requestId: 2 }} onReturnToScene={returnToScene} />);
+    expect(screen.getByRole('img', { name: 'L’aiguille' })).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'L’aiguille' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Revenir au point d’inspection' }));
+    expect(returnToScene).toHaveBeenCalledOnce();
+  });
+
+  it('ignores a request for a missing asset or an asset from another scene without stealing focus', () => {
+    const { rerender } = render(<FilmAssetInspector testId="first" />);
+    fireEvent.click(screen.getByRole('button', { name: /^Pièces/ }));
+    const selectedButton = screen.getByRole('button', { name: 'Voir L’aiguille' });
+    fireEvent.click(selectedButton);
+    selectedButton.focus();
+    const returnToScene = vi.fn();
+
+    for (const assetId of ['shell', 'unknown']) {
+      rerender(<FilmAssetInspector testId="first"
+        inspectionRequest={{ assetId, requestId: 3 }} onReturnToScene={returnToScene} />);
+      expect(screen.getByRole('img', { name: 'L’aiguille' })).toBeTruthy();
+      expect(document.activeElement).toBe(selectedButton);
+      expect(screen.queryByRole('button', { name: 'Revenir au point d’inspection' })).toBeNull();
+    }
+  });
+
+  it('keeps the chosen contrast background while comparing pieces and resets it for the next scene', () => {
+    const { rerender } = render(<FilmAssetInspector testId="first" />);
+    const imageSrc = screen.getByRole('img', { name: 'Le masque complet' }).getAttribute('src');
+    const backgroundControls = screen.getByRole('group', { name: 'Fond de l’aperçu' });
+    expect(within(backgroundControls).getByRole('button', { name: 'Damier' }).getAttribute('aria-pressed')).toBe('true');
+    fireEvent.click(within(backgroundControls).getByRole('button', { name: 'Clair' }));
+    expect(screen.getByRole('img', { name: 'Le masque complet' }).getAttribute('src')).toBe(imageSrc);
+    expect(screen.getByRole('img', { name: 'Le masque complet' }).parentElement?.classList.contains('film-assets__image-stage--light')).toBe(true);
+    fireEvent.click(screen.getByRole('button', { name: /^Pièces/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Voir L’aiguille' }));
+    expect(screen.getByRole('img', { name: 'L’aiguille' }).parentElement?.classList.contains('film-assets__image-stage--light')).toBe(true);
+    fireEvent.click(screen.getByRole('button', { name: 'Sombre' }));
+    expect(screen.getByRole('img', { name: 'L’aiguille' }).parentElement?.classList.contains('film-assets__image-stage--dark')).toBe(true);
+
+    rerender(<FilmAssetInspector testId="second" />);
+    expect(screen.getByRole('button', { name: 'Damier' }).getAttribute('aria-pressed')).toBe('true');
+  });
+
+  it('keeps keyboard input local and lets Escape reduce an image before returning to the room', () => {
+    const globalShortcut = vi.fn();
+    const returnToScene = vi.fn();
+    window.addEventListener('keydown', globalShortcut);
+    try {
+      render(<FilmAssetInspector testId="first"
+        inspectionRequest={{ assetId: 'hand', requestId: 1 }} onReturnToScene={returnToScene} />);
+      const heading = screen.getByRole('heading', { name: 'L’aiguille' });
+      for (const key of [' ', '1', '2', 'c']) fireEvent.keyDown(heading, { key });
+      expect(globalShortcut).not.toHaveBeenCalled();
+
+      fireEvent.click(screen.getByRole('button', { name: 'Agrandir l’aperçu' }));
+      fireEvent.keyDown(heading, { key: 'Escape' });
+      expect(returnToScene).not.toHaveBeenCalled();
+      expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Agrandir l’aperçu' }));
+      fireEvent.keyDown(document.activeElement!, { key: 'Escape' });
+      expect(returnToScene).toHaveBeenCalledOnce();
+      expect(globalShortcut).not.toHaveBeenCalled();
+    } finally {
+      window.removeEventListener('keydown', globalShortcut);
+    }
+  });
+
 });

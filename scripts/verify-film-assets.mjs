@@ -13,6 +13,19 @@ const unique = (values, name) => {
 unique(manifest.assets.map(asset => asset.id), 'asset id');
 unique(manifest.assets.map(asset => asset.src), 'asset path');
 unique(manifest.groups.map(group => group.id), 'group id');
+const indexedPaths = new Set(manifest.assets.map(asset => asset.src));
+function checkPackagedFiles(directory = 'film-assets') {
+  for (const entry of readdirSync(new URL(`public/${directory}/`, root), { withFileTypes: true })) {
+    const path = `${directory}/${entry.name}`;
+    if (entry.isDirectory()) checkPackagedFiles(path);
+    else if (!indexedPaths.has(path)) fail(`Unregistered film asset: ${path}`);
+  }
+}
+checkPackagedFiles();
+const canonicalCharacters = new Set([...readFileSync(new URL('src/services/preloadedData.ts', root), 'utf8')
+  .matchAll(/id:\s*'(canon-[^']+)'/g)].map(match => match[1]));
+unique(manifest.assets.filter(asset => asset.category === 'character' && asset.role === 'primary' && asset.characterId)
+  .map(asset => asset.characterId), 'primary character portrait');
 const knownScenes = new Set(readdirSync(new URL('src/services/', root))
   .filter(name => name.endsWith('Data.ts'))
   .flatMap(name => [...readFileSync(new URL(`src/services/${name}`, root), 'utf8').matchAll(/id:\s*'(test-[^']+)'/g)].map(match => match[1])));
@@ -60,6 +73,8 @@ for (const asset of manifest.assets) {
   if (!group || group.filmId !== asset.filmId) fail(`${asset.id}: invalid group`);
   if (!asset.sceneIds.length || asset.sceneIds.some(id => !knownScenes.has(id) || !group.sceneIds.includes(id))) fail(`${asset.id}: invalid scene binding`);
   if (asset.referenceIds.some(id => !knownReferences.has(id))) fail(`${asset.id}: unknown visual reference`);
+  if (asset.origin === 'generated' && !asset.referenceIds.length) fail(`${asset.id}: generated asset has no visual reference`);
+  if (asset.characterId && (asset.category !== 'character' || !canonicalCharacters.has(asset.characterId))) fail(`${asset.id}: invalid canonical character`);
   const bytes = readFileSync(new URL(`public/${asset.src}`, root));
   if (createHash('sha256').update(bytes).digest('hex') !== asset.sha256) fail(`${asset.id}: SHA-256 mismatch`);
   const png = inspectPng(bytes, asset.id);
@@ -71,4 +86,4 @@ for (const group of manifest.groups) {
   if (!manifest.assets.some(asset => asset.groupId === group.id)) fail(`${group.id}: empty group`);
   if (group.sceneIds.some(id => !knownScenes.has(id))) fail(`${group.id}: unknown scene`);
 }
-console.log(`Verified ${manifest.assets.length} PNGs, ${manifest.groups.length} groups, dimensions, alpha, SHA-256, visual references and scene bindings (${(bytesTotal / 1048576).toFixed(2)} MiB).`);
+console.log(`Verified ${manifest.assets.length} PNGs, ${manifest.groups.length} groups, package coverage, dimensions, alpha, SHA-256, visual references, canonical portraits and scene bindings (${(bytesTotal / 1048576).toFixed(2)} MiB).`);

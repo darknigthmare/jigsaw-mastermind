@@ -1,8 +1,10 @@
-import { useId, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 import { ArrowDown, Check, Eye, FileText, MapPin, ScanSearch } from 'lucide-react';
 import type { Campaign, SymbolicTest } from '../../types';
 import { TheatreWorkspace } from './TheatreWorkspace';
 import { FilmAssetInspector } from './FilmAssetInspector';
+import type { FilmAssetInspectionRequest } from './FilmAssetInspector';
+import { getFilmAssetsForInspection } from '../../services/filmAssetInspection';
 import { getTheatreWorkspaceFamily } from './theatreWorkspaceData';
 import './TheatreScene.css';
 
@@ -1083,11 +1085,16 @@ interface TheatreSceneProps {
   isPuzzleActive: boolean;
 }
 
-function SceneView({ scene }: { scene: OriginalScene }) {
+function SceneView({ scene, testId, onOpenAsset }: {
+  scene: OriginalScene;
+  testId: string;
+  onOpenAsset: (assetId: string, origin: HTMLButtonElement) => void;
+}) {
   const french = scene.locale === 'fr';
   const [selectedId, setSelectedId] = useState(scene.zones[0].id);
   const detailId = useId();
   const selectedZone = scene.zones.find(zone => zone.id === selectedId) ?? scene.zones[0];
+  const relatedAssets = getFilmAssetsForInspection(testId, selectedZone.id);
 
   return (
     <>
@@ -1131,13 +1138,56 @@ function SceneView({ scene }: { scene: OriginalScene }) {
             </button>
           ))}
         </div>
-        <div id={detailId} className="theatre-scene__detail" role="status" aria-live="polite" aria-atomic="true">
-          <span className="theatre-scene__eyebrow">{french ? 'À examiner' : 'In view'}</span>
-          <h4>{selectedZone.label}</h4>
-          <p>{selectedZone.description}</p>
+        <div className="theatre-scene__detail">
+          <div id={detailId} role="status" aria-live="polite" aria-atomic="true">
+            <span className="theatre-scene__eyebrow">{french ? 'À examiner' : 'In view'}</span>
+            <h4>{selectedZone.label}</h4>
+            <p>{selectedZone.description}</p>
+          </div>
+          {relatedAssets.length > 0 && (
+            <div className="theatre-scene__asset-links" role="group" aria-label="Dossier visuel du film">
+              <span className="theatre-scene__eyebrow">Dossier visuel du film</span>
+              {relatedAssets.map(asset => (
+                <button key={asset.id} type="button" aria-label={`Ouvrir le visuel : ${asset.title}`}
+                  onClick={event => onOpenAsset(asset.id, event.currentTarget)}>
+                  <ScanSearch size={16} aria-hidden="true" />
+                  <span>{asset.title}</span>
+                  <ArrowDown size={15} aria-hidden="true" />
+                </button>
+              ))}
+            </div>
+          )}
         </div>
         <p className="theatre-scene__inspection-note">{french ? 'Explorez librement. La réponse se saisit dans la console de l’étape.' : 'Room inspection is optional. Your response is made in the stage console.'}</p>
       </div>
+    </>
+  );
+}
+
+function IllustratedScene({ scene, testId }: { scene: OriginalScene; testId: string }) {
+  const [inspectionRequest, setInspectionRequest] = useState<FilmAssetInspectionRequest>();
+  const returnTarget = useRef<HTMLButtonElement | null>(null);
+  const roomRef = useRef<HTMLDivElement>(null);
+
+  function openAsset(assetId: string, origin: HTMLButtonElement) {
+    returnTarget.current = origin;
+    setInspectionRequest(previous => ({ assetId, requestId: (previous?.requestId ?? 0) + 1 }));
+  }
+
+  function returnToInspection() {
+    if (returnTarget.current?.isConnected) {
+      returnTarget.current.focus();
+    } else {
+      roomRef.current?.querySelector<HTMLButtonElement>('.theatre-scene__zone-list button[aria-pressed="true"]')?.focus();
+    }
+  }
+
+  return (
+    <>
+      <div ref={roomRef} className="theatre-scene__room">
+        <SceneView scene={scene} testId={testId} onOpenAsset={openAsset} />
+      </div>
+      <FilmAssetInspector testId={testId} inspectionRequest={inspectionRequest} onReturnToScene={returnToInspection} />
     </>
   );
 }
@@ -1169,7 +1219,7 @@ export function TheatreScene({ campaign, tests, currentTestIndex, completedTestI
       </header>
 
       {scene ? (
-        <div className="theatre-scene__room"><SceneView key={currentTest.id} scene={scene} /></div>
+        <IllustratedScene key={currentTest.id} scene={scene} testId={currentTest.id} />
       ) : currentTest ? (
         <TheatreWorkspace key={`${currentTest.id}-${currentTest.puzzleType}`} campaign={campaign} test={currentTest} subjectName={subjectName} isFinished={isFinished} isPlayingTape={isPlayingTape} isPuzzleActive={isPuzzleActive} />
       ) : (
@@ -1181,7 +1231,7 @@ export function TheatreScene({ campaign, tests, currentTestIndex, completedTestI
         </div>
       )}
 
-      {currentTest && <FilmAssetInspector testId={currentTest.id} />}
+      {currentTest && !scene && <FilmAssetInspector testId={currentTest.id} />}
 
       {currentTest?.sourceNote && (
         <aside className="theatre-scene__fidelity" aria-label={french ? 'Fiche de fidélité' : 'Fidelity note'}>

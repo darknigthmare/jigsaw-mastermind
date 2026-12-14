@@ -22,6 +22,8 @@ Les titres de salles, noms de cassettes et identifiants hérités sont des **rep
 
 **Premier lot : INTÉGRÉ, FIDÉLITÉ À VÉRIFIER.** Le [bilan du lot 01](ASSET_LOT01_2026-12-14.md) recense 37 PNG : 28 récupérés et 9 nouveaux. Ils apparaissent dans quatre scènes et dans les deux dossiers explicitement associés à Amanda et John. Le manifeste distingue récupération, variantes, raccordement et références. Le nombre d’images ne mesure ni le nombre de sujets différents ni le nombre d’animations. Billy reste manquant après un blocage de sortie du service de génération.
 
+**État après le lot 02 : 45 PNG, 12 collections, quatre scènes et quatre portraits canoniques.** Le [bilan du lot 02](ASSET_LOT02_2026-12-14.md) ajoute huit images de Saw I : portraits Adam/Gordon, pose assise d'Adam, magnétophone et trois calques, toilettes. Les points d'inspection ouvrent les objets associés ; la recette sur ordinateur et mobile est désormais réalisée. Les 28 fichiers récupérés sont déjà présents dans la même PR, sans duplication. Les pièces ne sont pas encore assemblées en animation et les réserves de contour/fidélité restent ouvertes. Les films suivants ne sont pas déclarés terminés par ce lot.
+
 Dans la base auditée, les 68 scènes de films utilisent **67 fichiers de fond différents** : les étapes `needle-pit` et `furnace` de Saw II partagent `saw-ii-basement.jpg`. Les dix scènes du roster ont dix autres fonds. Ces **77 fonds pour 78 entrées** sont déjà présents ; leurs calques autonomes, leur fidélité aux films et leurs éventuelles variantes restent à établir. Ce comptage ne porte pas sur les autres campagnes originales ni sur les cinq décors génériques.
 
 ## 2. Contrat de production
@@ -73,6 +75,8 @@ Toutes les lignes de pièces/props ci-dessous sont **à produire ou à compléte
 **Source :** [sawOneTwoData.ts](../src/services/sawOneTwoData.ts) · campagne `camp-saw-i` · 7 étapes.
 
 **Personnages à produire / compléter.** Dossiers existants : John Kramer, Amanda Young, Lawrence Gordon et Adam Stanheight. Les cassettes nomment aussi Paul, Mark, Jeff, Tapp, Sing et Zep. Produire portraits, corps et tenues par scène après identification sur référence ; ne pas fusionner deux personnages partageant un prénom.
+
+**Avancée du lot 02.** Les quatre dossiers disposent maintenant d'un portrait associé par ID exact. Adam possède aussi une pose assise statique, avec une frange claire à reprendre sur l'épaule et la manche gauche. Le magnétophone est disponible en vue complète et trois calques inspectables ; les toilettes sont un objet isolé. Leurs références et limites sont au manifeste. Les autres corps, états, lieux et animations de Saw I restent au backlog.
 
 | Étape réelle du code | Famille à relever | Lieu / fond existant — interprétation | Pièces graphiques et props à compléter |
 | --- | --- | --- | --- |

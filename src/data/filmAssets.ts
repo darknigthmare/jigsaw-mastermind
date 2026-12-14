@@ -67,6 +67,38 @@ export const FILM_ASSET_GROUPS: FilmAssetGroup[] = [
     "sceneIds": [
       "test-s1-bathroom"
     ]
+  },
+  {
+    "id": "tape-recorder",
+    "title": "Magnétophone — vue et pièces",
+    "filmId": "saw-i",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ]
+  },
+  {
+    "id": "bathroom-fittings",
+    "title": "Salle de bains — sanitaires",
+    "filmId": "saw-i",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ]
+  },
+  {
+    "id": "adam-i",
+    "title": "Adam — portrait et pose",
+    "filmId": "saw-i",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ]
+  },
+  {
+    "id": "gordon-i",
+    "title": "Gordon — portrait de dossier",
+    "filmId": "saw-i",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ]
   }
 ];
 
@@ -856,6 +888,178 @@ export const FILM_ASSETS: FilmAsset[] = [
     "referenceIds": [
       "propstore-gordon-hacksaw-2004"
     ]
+  },
+  {
+    "id": "saw-i-tape-recorder",
+    "title": "Magnétophone RN-305 — vue complète",
+    "groupId": "tape-recorder",
+    "category": "prop",
+    "role": "primary",
+    "referenceIds": [
+      "icollector-recorder-2004"
+    ],
+    "notes": "Vue de face référencée à la photographie Premiere Props. Le modèle et l'usure sont visibles ; surfaces arrière non documentées, détail des inscriptions et proportions à contrôler.",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "filmId": "saw-i",
+    "reviewStatus": "review-needed",
+    "origin": "generated",
+    "src": "film-assets/saw-i/saw-i-tape-recorder.png",
+    "width": 1199,
+    "height": 1312,
+    "sha256": "3519308bf11bcc24460c2a4e399f44dc734ee99e935e608542b51586f7ffd797"
+  },
+  {
+    "id": "saw-i-toilet",
+    "title": "Toilettes de la salle de bains",
+    "groupId": "bathroom-fittings",
+    "category": "environment",
+    "role": "primary",
+    "referenceIds": [
+      "looper-bathroom-2004"
+    ],
+    "notes": "Toilettes isolées d'une capture du film ; cœur, silhouette, siège gris et pied étroit observés. Détails de surface, dos et petit bord au contact du sol reconstruits ; dominante bleue neutralisée.",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "filmId": "saw-i",
+    "reviewStatus": "review-needed",
+    "origin": "generated",
+    "src": "film-assets/saw-i/saw-i-toilet.png",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "d21643b7b1249d8195c7918d46971a51af808f8d7c9e5751c2b70b12656d3eab"
+  },
+  {
+    "id": "saw-i-adam-portrait",
+    "src": "film-assets/saw-i/saw-i-adam-portrait.png",
+    "width": 1303,
+    "height": 1207,
+    "sha256": "d8981e78d0655e6d0e7f16902aa8a86f09b6cb0fdabf0eb57704b7d58efffbb3",
+    "title": "Adam Stanheight — portrait, surchemise rayée",
+    "groupId": "adam-i",
+    "role": "primary",
+    "characterId": "canon-adam-stanheight",
+    "referenceIds": [
+      "filmsite-saw2004"
+    ],
+    "notes": "Portrait individuel d’Adam en surchemise rayée, d’après la capture de Saw I. Visage, cheveux et tenue comparés visuellement ; détails fins reconstruits depuis une capture 160 px et épaules complétées. Deux retouches Imagegen améliorent marge et détourage. De très légères franges colorées à faible alpha subsistent : revue sur fond clair/sombre nécessaire. Ne constitue pas un corps animé ni une validation 1:1.",
+    "filmId": "saw-i",
+    "category": "character",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "reviewStatus": "review-needed",
+    "origin": "generated"
+  },
+  {
+    "id": "saw-i-gordon-portrait",
+    "src": "film-assets/saw-i/saw-i-gordon-portrait.png",
+    "width": 1372,
+    "height": 1147,
+    "sha256": "c61671d7a7770cac3ddf7ed10d011243c8ff058ef2ca5d566e1c914cd83d6614",
+    "title": "Lawrence Gordon — portrait, chemise bleue",
+    "groupId": "gordon-i",
+    "role": "primary",
+    "characterId": "canon-lawrence-gordon",
+    "referenceIds": [
+      "filmsite-saw2004"
+    ],
+    "notes": "Portrait individuel de Gordon en chemise bleue de Saw I. Capture source 160 px : détails fins et largeur des épaules reconstruits. Retouche Imagegen pour retirer la marque de joue ajoutée lors de la première génération ; peau intacte dans la sortie retenue. Légères franges colorées à faible alpha encore à valider sur fonds de contraste. Aucune certification 1:1.",
+    "filmId": "saw-i",
+    "category": "character",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "reviewStatus": "review-needed",
+    "origin": "generated"
+  },
+  {
+    "id": "saw-i-adam-seated",
+    "src": "film-assets/saw-i/saw-i-adam-seated.png",
+    "width": 1182,
+    "height": 1330,
+    "sha256": "009dc1c1ebfa4f09537b7f4cd26bd5f952f24ad7b8e73536df1d5c21a88639a1",
+    "title": "Adam Stanheight — pose assise, t-shirt blanc",
+    "groupId": "adam-i",
+    "role": "variant",
+    "characterId": "canon-adam-stanheight",
+    "referenceIds": [
+      "looper-bathroom-2004",
+      "slashfilm-adam-recorder"
+    ],
+    "notes": "Pose individuelle assise d’Adam, t-shirt blanc et jean ; personnage isolé de la baignoire et du décor. Le plan de référence guide la silhouette générale, les mains et les jambes. Les petits détails, le pied masqué et l’extrémité basse partiellement occultée sont reconstruits ; la tête est plus redressée que dans le plan. Défaut visuel encore présent : frange blanche visible sur l’épaule/manche gauche et quelques contours bleus. Une retouche ciblée Imagegen n’a pas résolu le défaut ; candidat de retouche non retenu. Une pose unique, sans rig, frames d’animation ni placement validé dans la scène ; fidélité à valider.",
+    "filmId": "saw-i",
+    "category": "character",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "reviewStatus": "review-needed",
+    "origin": "generated"
+  },
+  {
+    "id": "saw-i-recorder-cassette-door",
+    "title": "Volet de cassette du magnétophone",
+    "groupId": "tape-recorder",
+    "category": "prop",
+    "role": "part",
+    "referenceIds": [
+      "icollector-recorder-2004"
+    ],
+    "notes": "Calque visuel indépendant du volet fermé. Inscription corrigée à partir de la référence. Raccords, occultation et géométrie d'assemblage à valider avant animation.",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "filmId": "saw-i",
+    "reviewStatus": "review-needed",
+    "origin": "generated",
+    "src": "film-assets/saw-i/saw-i-recorder-cassette-door.png",
+    "width": 1199,
+    "height": 1312,
+    "sha256": "246df6ec247056d02d0f73081ba1a01e8db1aa1572ad9f7ff08c2a32f8017c00"
+  },
+  {
+    "id": "saw-i-recorder-lanyard",
+    "title": "Dragonne du magnétophone",
+    "groupId": "tape-recorder",
+    "category": "prop",
+    "role": "part",
+    "referenceIds": [
+      "icollector-recorder-2004"
+    ],
+    "notes": "Cordon isolé ; continuité des portions cachées reconstruite. Pose d'inspection distincte de la courbe exacte attachée au boîtier. Ce calque n'est pas encore un rig. Le rendu est contrôlé sur les fonds clair et sombre ; le contour reste à valider artistiquement.",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "filmId": "saw-i",
+    "reviewStatus": "review-needed",
+    "origin": "generated",
+    "src": "film-assets/saw-i/saw-i-recorder-lanyard.png",
+    "width": 1024,
+    "height": 1536,
+    "sha256": "0dab84ceefd8a0a84274048b127211afdbf8e1c8ab9690d40b29e67b84b12f28"
+  },
+  {
+    "id": "saw-i-recorder-speaker-cover",
+    "title": "Façade du haut-parleur du magnétophone",
+    "groupId": "tape-recorder",
+    "category": "prop",
+    "role": "part",
+    "referenceIds": [
+      "icollector-recorder-2004"
+    ],
+    "notes": "Façade perforée isolée d'après la photographie. La densité de grille et les détails de surface sont reconstruits ; superposition et échelle non validées. Une fine frange claire persiste sur le bord supérieur malgré la retouche Imagegen ; nettoyage de contour encore nécessaire.",
+    "sceneIds": [
+      "test-s1-bathroom"
+    ],
+    "filmId": "saw-i",
+    "reviewStatus": "review-needed",
+    "origin": "generated",
+    "src": "film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "e485b7017a75fa27f31396188d5a84c7277724229c967e7b015f291e338b6dca"
   }
 ];
 
