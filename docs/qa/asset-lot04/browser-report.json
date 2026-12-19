@@ -1,0 +1,916 @@
+{
+  "testedAt": "2026-12-14T08:51:18.993381+00:00",
+  "assetCount": 69,
+  "collectionCount": 19,
+  "lotAssetIds": [
+    "saw-i-bathroom-phone",
+    "saw-i-bathroom-phone-cover",
+    "saw-i-bathroom-phone-antenna",
+    "saw-i-toilet-cistern-lid",
+    "saw-i-toilet-open-cistern",
+    "saw-i-bathroom-chain-segment",
+    "saw-i-gordon-ankle-cuff",
+    "saw-i-gordon-padlock"
+  ],
+  "assetHashes": {
+    "saw-i-bathroom-phone": "6c000c42d95b3e334d9c6fe90124c3fb9d9dfcbde6fdadbc710b3ae938a9ed68",
+    "saw-i-bathroom-phone-cover": "4aa148df28d2b23cb74420500e2d76da7edc5da26bc14e3510922bf6711d9145",
+    "saw-i-bathroom-phone-antenna": "dafb0c20ec4bd40aac36e38714bd1311a377f7e9d0ec70e523ac3f0ce993d9fd",
+    "saw-i-toilet-cistern-lid": "3eb114419c95c5a406bc824fbfc997b56cc7f25b83824168092eb4e524da8b6b",
+    "saw-i-toilet-open-cistern": "440aedbb1d39ee8f7700a76f362a153325192ac4c1a6a2fe45e1e967d70a0a10",
+    "saw-i-bathroom-chain-segment": "ab8bbbe1a2a44199bed499a5fa617141d3a52bc1c622d52297d718852552bfb1",
+    "saw-i-gordon-ankle-cuff": "4e40af98fcf3d269db4b7da1cd8c573a847740f956cc73d0a60e49091732c1e7",
+    "saw-i-gordon-padlock": "5830bc6ed8936f22424befd4b6ef8fb9242fccd702802ffc1ba153b6e7df7fa8"
+  },
+  "sourceHashes": {
+    "docs/film-assets-manifest.json": "684998ff76cd5c634eefd14c68d05d1d06b5a2cbd6f959c2f2112d2b57e508bb",
+    "src/data/filmAssets.ts": "e24f2ca46adef1c697060e46f22e876483f9dade32b74f5da6b80012230c1f07",
+    "src/services/filmAssetInspection.ts": "0b26e84491e9b382d702d1689cf614fd06ddc4bf1e9f1c4cf991d42ab1ded42a",
+    "src/services/filmSetExploration.ts": "70e21677ca25877e7d88cd9234ca60cff339e37e3aa7e73fcd391373ab6f8709",
+    "src/components/common/TheatreScene.tsx": "a68f990f4c24b34ec8e903a9a72246eb2fa3fa1a8e4395ce8bf2863f19b88473",
+    "src/components/common/TheatreScene.css": "280ca7d7e4019de85d1038ab81bb0ce15d39d8d270fe527c05d5889737db3561",
+    "src/components/common/FilmAssetInspector.tsx": "4df2212eb085e5dc31b6b9542eb0aeb2acc39d1fbe45b1932bc8cf730384eeb1",
+    "src/components/common/FilmAssetInspector.css": "5e2823da68576c62bb1105f49cf4a905a940ad6b76a86a21c73d69564367212c",
+    "src/components/common/FilmSetExplorer.tsx": "0e656288137c05c2b2fefb3ab9bca2ecc4cafe0b7d9a847ee8b3ca2e30654c5b",
+    "src/components/common/FilmSetExplorer.css": "95e2bb45082b230b92d5370346b19e8761d2e2e1cec3172ef9bebc296895fced",
+    "src/views/TheatreMode.tsx": "14a6997f8cfbacdb33bbdc8f4151854f9208368de4b833f0394382c70ce0ce81",
+    "src/context/AppContext.tsx": "0faf3d84df03c144d9bf075af27cb82f022e1215c3d2bcb00605e315fe21ec5f",
+    "src/services/preloadedData.ts": "44462686569edfeca6abb4e5295565d952583867bbf968ab31cd964cf9701450",
+    "src/services/db.ts": "bb97ad6346e6f496df9e874febf61aaf0039985356704f2d1ccacf06273f172d",
+    "docs/qa/asset-lot04/check_browser.py": "3c4beef19895f1b653aaf86f70edb5d4a37f1443f2e0c22a8eff270fed1208b4"
+  },
+  "scope": "Saw I bathroom: eight new lot 04 PNGs, each on light and dark backgrounds on desktop and mobile; six new inspection links; five set markers and three offscreen objects; focus, keyboard/touch, Escape, overflow and saved response/score invariance. Actual UI controls, no simulation state injected.",
+  "limits": "Local Chromium/Vite verification. The other seven-stage campaign flow remains covered by lot 03; not repeated here. Technical verification does not certify 1:1 visual fidelity, perfect cutouts, animation, rigs, external deployment or all 69 assets in this lot.",
+  "runs": [
+    {
+      "label": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "assets": [
+        {
+          "id": "saw-i-bathroom-phone",
+          "path": "/film-assets/saw-i/saw-i-bathroom-phone.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1536,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-bathroom-phone-cover",
+          "path": "/film-assets/saw-i/saw-i-bathroom-phone-cover.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1536,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-bathroom-phone-antenna",
+          "path": "/film-assets/saw-i/saw-i-bathroom-phone-antenna.png",
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-toilet-cistern-lid",
+          "path": "/film-assets/saw-i/saw-i-toilet-cistern-lid.png",
+          "naturalWidth": 2172,
+          "naturalHeight": 724,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-toilet-open-cistern",
+          "path": "/film-assets/saw-i/saw-i-toilet-open-cistern.png",
+          "naturalWidth": 1086,
+          "naturalHeight": 1448,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-bathroom-chain-segment",
+          "path": "/film-assets/saw-i/saw-i-bathroom-chain-segment.png",
+          "naturalWidth": 2172,
+          "naturalHeight": 724,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-gordon-ankle-cuff",
+          "path": "/film-assets/saw-i/saw-i-gordon-ankle-cuff.png",
+          "naturalWidth": 1385,
+          "naturalHeight": 1136,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-gordon-padlock",
+          "path": "/film-assets/saw-i/saw-i-gordon-padlock.png",
+          "naturalWidth": 1312,
+          "naturalHeight": 1199,
+          "renderedWidth": 911.203125,
+          "renderedHeight": 356,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        }
+      ],
+      "inspectionLinks": [
+        {
+          "zone": "Registre d’entretien",
+          "assetId": "saw-i-bathroom-phone"
+        },
+        {
+          "zone": "Grille de dalles",
+          "assetId": "saw-i-toilet-cistern-lid"
+        },
+        {
+          "zone": "Grille de dalles",
+          "assetId": "saw-i-toilet-open-cistern"
+        },
+        {
+          "zone": "Chaîne au tuyau",
+          "assetId": "saw-i-gordon-ankle-cuff"
+        },
+        {
+          "zone": "Chaîne au tuyau",
+          "assetId": "saw-i-gordon-padlock"
+        },
+        {
+          "zone": "Chaîne au tuyau",
+          "assetId": "saw-i-bathroom-chain-segment"
+        }
+      ],
+      "setObjects": [
+        {
+          "id": "saw-i-urinal",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-toilet",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-bathtub",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-sink",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-fluorescent-light",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-bathroom-clock",
+          "placement": "offscreen-list"
+        },
+        {
+          "id": "saw-i-bathroom-phone",
+          "placement": "offscreen-list"
+        },
+        {
+          "id": "saw-i-gordon-ankle-cuff",
+          "placement": "offscreen-list"
+        }
+      ],
+      "checks": [
+        {
+          "phase": "lot-previews",
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "containers": [
+            {
+              "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+              "client": 1440,
+              "scroll": 1440
+            },
+            {
+              "className": "theatre-scene",
+              "client": 1278,
+              "scroll": 1278
+            },
+            {
+              "className": "film-set-explorer",
+              "client": 1278,
+              "scroll": 1278
+            },
+            {
+              "className": "film-assets",
+              "client": 1278,
+              "scroll": 1278
+            },
+            {
+              "className": "film-assets__image-stage film-assets__image-stage--dark",
+              "client": 943,
+              "scroll": 943
+            }
+          ],
+          "broken": []
+        },
+        {
+          "phase": "set-exploration",
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "containers": [
+            {
+              "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+              "client": 1440,
+              "scroll": 1440
+            },
+            {
+              "className": "theatre-scene",
+              "client": 1278,
+              "scroll": 1278
+            },
+            {
+              "className": "film-set-explorer",
+              "client": 1278,
+              "scroll": 1278
+            },
+            {
+              "className": "film-assets",
+              "client": 1278,
+              "scroll": 1278
+            },
+            {
+              "className": "film-assets__image-stage film-assets__image-stage--checker",
+              "client": 943,
+              "scroll": 943
+            }
+          ],
+          "broken": []
+        }
+      ],
+      "events": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "networkErrors": []
+      },
+      "setLayout": {
+        "visual": {
+          "left": 81,
+          "top": 157.8125,
+          "right": 1359,
+          "bottom": 843.828125,
+          "width": 1278,
+          "height": 686.015625
+        },
+        "image": {
+          "left": 81,
+          "top": 157.8125,
+          "right": 1359,
+          "bottom": 843.828125,
+          "width": 1278,
+          "height": 686.015625
+        },
+        "points": [
+          {
+            "label": "Repère du décor : Urinoir",
+            "left": 148.453125,
+            "top": 513.109375,
+            "right": 192.453125,
+            "bottom": 557.109375,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Toilettes",
+            "left": 608.53125,
+            "top": 492.53125,
+            "right": 652.53125,
+            "bottom": 536.53125,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Baignoire",
+            "left": 915.25,
+            "top": 471.953125,
+            "right": 959.25,
+            "bottom": 515.953125,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Lavabo",
+            "left": 1260.3125,
+            "top": 513.109375,
+            "right": 1304.3125,
+            "bottom": 557.109375,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Plafonnier",
+            "left": 813.015625,
+            "top": 224.984375,
+            "right": 857.015625,
+            "bottom": 268.984375,
+            "width": 44,
+            "height": 44
+          }
+        ]
+      },
+      "keyboardVerified": true,
+      "stateBefore": {
+        "currentTestIndex": 0,
+        "decisions": [],
+        "scores": {
+          "responsibility": 50,
+          "truth": 50,
+          "empathy": 50,
+          "courage": 50,
+          "denial": 50,
+          "cooperation": 50,
+          "acceptance": 50
+        },
+        "puzzleInput": "",
+        "puzzleAttempts": 0,
+        "isPuzzleActive": true,
+        "isPuzzleSolved": false,
+        "isFinished": false,
+        "isPlayingTape": false
+      },
+      "stateAfter": {
+        "currentTestIndex": 0,
+        "decisions": [],
+        "scores": {
+          "responsibility": 50,
+          "truth": 50,
+          "empathy": 50,
+          "courage": 50,
+          "denial": 50,
+          "cooperation": 50,
+          "acceptance": 50
+        },
+        "puzzleInput": "",
+        "puzzleAttempts": 0,
+        "isPuzzleActive": true,
+        "isPuzzleSolved": false,
+        "isFinished": false,
+        "isPlayingTape": false
+      },
+      "responseAndScoresUnchanged": true
+    },
+    {
+      "label": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "assets": [
+        {
+          "id": "saw-i-bathroom-phone",
+          "path": "/film-assets/saw-i/saw-i-bathroom-phone.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1536,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-bathroom-phone-cover",
+          "path": "/film-assets/saw-i/saw-i-bathroom-phone-cover.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 1536,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-bathroom-phone-antenna",
+          "path": "/film-assets/saw-i/saw-i-bathroom-phone-antenna.png",
+          "naturalWidth": 1254,
+          "naturalHeight": 1254,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-toilet-cistern-lid",
+          "path": "/film-assets/saw-i/saw-i-toilet-cistern-lid.png",
+          "naturalWidth": 2172,
+          "naturalHeight": 724,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-toilet-open-cistern",
+          "path": "/film-assets/saw-i/saw-i-toilet-open-cistern.png",
+          "naturalWidth": 1086,
+          "naturalHeight": 1448,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-bathroom-chain-segment",
+          "path": "/film-assets/saw-i/saw-i-bathroom-chain-segment.png",
+          "naturalWidth": 2172,
+          "naturalHeight": 724,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-gordon-ankle-cuff",
+          "path": "/film-assets/saw-i/saw-i-gordon-ankle-cuff.png",
+          "naturalWidth": 1385,
+          "naturalHeight": 1136,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        },
+        {
+          "id": "saw-i-gordon-padlock",
+          "path": "/film-assets/saw-i/saw-i-gordon-padlock.png",
+          "naturalWidth": 1312,
+          "naturalHeight": 1199,
+          "renderedWidth": 298,
+          "renderedHeight": 244,
+          "objectFit": "contain",
+          "backgrounds": [
+            {
+              "name": "Clair",
+              "background": "rgb(231, 233, 226)",
+              "image": "none"
+            },
+            {
+              "name": "Sombre",
+              "background": "rgb(8, 11, 9)",
+              "image": "none"
+            }
+          ]
+        }
+      ],
+      "inspectionLinks": [
+        {
+          "zone": "Registre d’entretien",
+          "assetId": "saw-i-bathroom-phone"
+        },
+        {
+          "zone": "Grille de dalles",
+          "assetId": "saw-i-toilet-cistern-lid"
+        },
+        {
+          "zone": "Grille de dalles",
+          "assetId": "saw-i-toilet-open-cistern"
+        },
+        {
+          "zone": "Chaîne au tuyau",
+          "assetId": "saw-i-gordon-ankle-cuff"
+        },
+        {
+          "zone": "Chaîne au tuyau",
+          "assetId": "saw-i-gordon-padlock"
+        },
+        {
+          "zone": "Chaîne au tuyau",
+          "assetId": "saw-i-bathroom-chain-segment"
+        }
+      ],
+      "setObjects": [
+        {
+          "id": "saw-i-urinal",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-toilet",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-bathtub",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-sink",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-fluorescent-light",
+          "placement": "visible-marker"
+        },
+        {
+          "id": "saw-i-bathroom-clock",
+          "placement": "offscreen-list"
+        },
+        {
+          "id": "saw-i-bathroom-phone",
+          "placement": "offscreen-list"
+        },
+        {
+          "id": "saw-i-gordon-ankle-cuff",
+          "placement": "offscreen-list"
+        }
+      ],
+      "checks": [
+        {
+          "phase": "lot-previews",
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "containers": [
+            {
+              "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+              "client": 390,
+              "scroll": 390
+            },
+            {
+              "className": "theatre-scene",
+              "client": 364,
+              "scroll": 364
+            },
+            {
+              "className": "film-set-explorer",
+              "client": 364,
+              "scroll": 364
+            },
+            {
+              "className": "film-assets",
+              "client": 364,
+              "scroll": 364
+            },
+            {
+              "className": "film-assets__image-stage film-assets__image-stage--dark",
+              "client": 330,
+              "scroll": 330
+            }
+          ],
+          "broken": []
+        },
+        {
+          "phase": "set-exploration",
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "containers": [
+            {
+              "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+              "client": 390,
+              "scroll": 390
+            },
+            {
+              "className": "theatre-scene",
+              "client": 364,
+              "scroll": 364
+            },
+            {
+              "className": "film-set-explorer",
+              "client": 364,
+              "scroll": 364
+            },
+            {
+              "className": "film-assets",
+              "client": 364,
+              "scroll": 364
+            },
+            {
+              "className": "film-assets__image-stage film-assets__image-stage--checker",
+              "client": 330,
+              "scroll": 330
+            }
+          ],
+          "broken": []
+        }
+      ],
+      "events": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "networkErrors": []
+      },
+      "setLayout": {
+        "visual": {
+          "left": 13,
+          "top": 213.1875,
+          "right": 377,
+          "bottom": 408.578125,
+          "width": 364,
+          "height": 195.390625
+        },
+        "image": {
+          "left": 13,
+          "top": 213.1875,
+          "right": 377,
+          "bottom": 408.578125,
+          "width": 364,
+          "height": 195.390625
+        },
+        "points": [
+          {
+            "label": "Repère du décor : Urinoir",
+            "left": 16.46875,
+            "top": 298.640625,
+            "right": 60.46875,
+            "bottom": 342.640625,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Toilettes",
+            "left": 147.515625,
+            "top": 292.78125,
+            "right": 191.515625,
+            "bottom": 336.78125,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Baignoire",
+            "left": 234.875,
+            "top": 286.921875,
+            "right": 278.875,
+            "bottom": 330.921875,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Lavabo",
+            "left": 331,
+            "top": 298.640625,
+            "right": 375,
+            "bottom": 342.640625,
+            "width": 44,
+            "height": 44
+          },
+          {
+            "label": "Repère du décor : Plafonnier",
+            "left": 205.75,
+            "top": 216.578125,
+            "right": 249.75,
+            "bottom": 260.578125,
+            "width": 44,
+            "height": 44
+          }
+        ]
+      },
+      "keyboardVerified": true,
+      "stateBefore": {
+        "currentTestIndex": 0,
+        "decisions": [],
+        "scores": {
+          "responsibility": 50,
+          "truth": 50,
+          "empathy": 50,
+          "courage": 50,
+          "denial": 50,
+          "cooperation": 50,
+          "acceptance": 50
+        },
+        "puzzleInput": "",
+        "puzzleAttempts": 0,
+        "isPuzzleActive": true,
+        "isPuzzleSolved": false,
+        "isFinished": false,
+        "isPlayingTape": false
+      },
+      "stateAfter": {
+        "currentTestIndex": 0,
+        "decisions": [],
+        "scores": {
+          "responsibility": 50,
+          "truth": 50,
+          "empathy": 50,
+          "courage": 50,
+          "denial": 50,
+          "cooperation": 50,
+          "acceptance": 50
+        },
+        "puzzleInput": "",
+        "puzzleAttempts": 0,
+        "isPuzzleActive": true,
+        "isPuzzleSolved": false,
+        "isFinished": false,
+        "isPlayingTape": false
+      },
+      "responseAndScoresUnchanged": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "v60-phone-clair-desktop.png",
+      "run": "desktop",
+      "sha256": "09aecdfe0facfc2c761a675045f91101c52b296c2a2932fa4c9124015d3f529f"
+    },
+    {
+      "file": "v60-cover-sombre-desktop.png",
+      "run": "desktop",
+      "sha256": "d3773f2ad13fa236795086050a8467b07e7e3f05d797082cc736063a22d8ce38"
+    },
+    {
+      "file": "gordon-padlock-sombre-desktop.png",
+      "run": "desktop",
+      "sha256": "6265fdbd5ac107ed42f355bbf1ca7d1935d710d90374ad374cc5fe6dd331d11f"
+    },
+    {
+      "file": "bathroom-explorer-desktop.png",
+      "run": "desktop",
+      "sha256": "82bbc055b5c2ca6622ead76b352945ddba108c269ce6dd8a5a71c656aeec006a"
+    },
+    {
+      "file": "toilet-open-cistern-clair-mobile.png",
+      "run": "mobile",
+      "sha256": "fd2d52561222125f320c6aeae6fe3a8b74e690fd5d256bcfad079f3b39c6e5c1"
+    },
+    {
+      "file": "gordon-cuff-clair-mobile.png",
+      "run": "mobile",
+      "sha256": "f7c4d9fb382152a806f9972de8c52233d61850cd933c2d4bdb058032fd07f1bd"
+    },
+    {
+      "file": "bathroom-objects-mobile.png",
+      "run": "mobile",
+      "sha256": "8fb5b571061be11b1ffff57f7d3d1d7de15feb87bb034a5a81668ed4ce6187fa"
+    }
+  ],
+  "browser": "Chromium 158.0.8127.0 / Playwright Python",
+  "allLot04AssetsRendered": true,
+  "finishedAt": "2026-12-14T08:51:37.619054+00:00"
+}

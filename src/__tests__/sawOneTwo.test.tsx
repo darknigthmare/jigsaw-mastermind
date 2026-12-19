@@ -112,7 +112,7 @@ describe('Saw I & II: formula applied to the founding films', () => {
           completedTestIds={[]} isFinished={false} isPlayingTape={false} isPuzzleActive />,
       );
       expect(screen.getByRole('heading', { level: 1, name: room })).toBeTruthy();
-      expect(screen.getByRole('img').getAttribute('src')).toContain(image);
+      expect(screen.getAllByRole('img').find(element => element.classList.contains('theatre-scene__image'))?.getAttribute('src')).toContain(image);
       expect(screen.getAllByRole('button', { name: /^Examiner / })).toHaveLength(4);
       expect(screen.getByText(/Référence documentaire/)).toBeTruthy();
       expect(existsSync(join(process.cwd(), 'public/theatre', image)), image).toBe(true);

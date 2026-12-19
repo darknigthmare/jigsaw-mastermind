@@ -4,6 +4,8 @@
 
 > **Note de version.** Cette bible remplace la v1.0 commitée le 20 novembre 2026 et la v3 locale restée non commitée. Elle décrit d’abord le **build réellement livré** : la Station de contrôle en FPS et le Théâtre d’enquête. L’Architecte, la Régie et la Victime sont conservés comme **extension de conception**, clairement séparée de ce qui est jouable aujourd’hui.
 
+> **Reprise visuelle du 14 décembre 2026.** La production demandée vise désormais des assets fidèles aux références des films, avec personnages individuels, pièces graphiques de pièges séparées, props, lieux, textures, HUD et animations. Le [backlog film par film](ASSET_BACKLOG_FILMS.md) couvre les 68 étapes filmiques et les dix étapes du roster présentes dans le code. Les fonds historiques restent des interprétations ; leur existence ne prouve pas une fidélité visuelle 1:1. Le [manifeste des assets](../src/data/filmAssets.ts) fait foi pour le contenu du lot en cours et ses statuts. Les chiffres et statuts du build de référence ci-dessous restent historiques.
+
 ## 0. Comment lire cette bible
 
 Chaque élément porte l’un des trois statuts suivants :
@@ -786,6 +788,16 @@ Une fiche de **niveau** ajoute l’arrivée, le chemin critique, le chemin optio
 - Registre : source, licence, auteur, date, empreinte.
 - Formats : glTF 2.0 pour la 3D, WebP/PNG pour les illustrations, 48 kHz pour l’audio.
 - Toute image du Théâtre est vérifiée sur fichier, affichage, texte alternatif et points d’inspection.
+
+### 11.5 Reprise visuelle par film — chantier du 14 décembre 2026
+
+**Statut : EN COURS.** Le premier lot reprend les PNG déjà générés et prépare leur raccordement aux scènes. Le [backlog des assets](ASSET_BACKLOG_FILMS.md) suit les identifiants réels des dix campagnes, puis les dix transpositions du roster. Il ne prétend pas inventorier toutes les apparitions de la franchise.
+
+La direction artistique de cette reprise est la **conformité visuelle à une référence identifiée** : forme, visage, tenue, vue, couleur, surface et accessoire doivent pouvoir être comparés au plan retenu. Chaque composant utile au rendu reçoit son propre sprite transparent ; un fichier de variante conserve son identité et sa provenance. Les pivots et calques servent au compositing numérique. Aucun détail de fabrication réelle n’est requis.
+
+Un asset généré, un asset intégré, une animation et une fidélité validée sont quatre états différents. La validation visuelle demande un film et une édition, une source consultable, un repère de plan ou de capture, la vue observée et les écarts constatés. Les parties non visibles restent à vérifier. Un PNG isolé ne constitue pas une séquence animée.
+
+Le [manifeste `filmAssets.ts`](../src/data/filmAssets.ts) donne les fichiers et rattachements effectivement disponibles. Les ambiguïtés héritées des cassettes ou des identifiants sont consignées dans le backlog avant attribution d’un personnage ou d’une famille de pièges. Les nouvelles images doivent être cohérentes avec les textes affichés et ne pas modifier silencieusement les identifiants utilisés par les sauvegardes.
 
 ---
 

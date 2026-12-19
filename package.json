@@ -10,7 +10,9 @@
     "test": "vitest run",
     "station:export": "bash scripts/export-station.sh",
     "station:test": "bash scripts/test-station.sh",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "assets:sync": "node scripts/sync-film-assets.mjs",
+    "assets:check": "node scripts/sync-film-assets.mjs --check && node scripts/verify-film-assets.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.22.0",

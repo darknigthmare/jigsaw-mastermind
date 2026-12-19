@@ -8,6 +8,62 @@ import { SAW_FIVE_SEVEN_TESTS } from './sawFiveSevenData';
 import { SAW_LEGACY_TESTS } from './sawLegacyData';
 import { FICTIONAL_ARCHITECT_TESTS } from './fictionalArchitectData';
 
+export const SAW_I_SUPPORTING_CONTENT_ID = 'saw-i-supporting-dossiers-v1';
+
+// Saw (2004): https://www.filmsite.org/saw.html and the published workshop
+// sequence https://www.youtube.com/watch?v=6oet8hbsSHY. The dossier's moral
+// fields are reading prompts, not additional biographical claims.
+export const SAW_I_SUPPORTING_CHARACTERS: CharacterProfile[] = [
+  {
+    id: 'canon-zep-hindle',
+    name: 'Zep Hindle',
+    role: 'Employé de l’hôpital, exécutant sous contrainte',
+    archetype: 'L’otage devenu geôlier',
+    timelinePeriod: 'saw-i',
+    moralFlaw: 'Reporte sur la famille Gordon les menaces qu’il reçoit.',
+    symbolicFear: 'Mourir avant d’obtenir l’antidote.',
+    redemptionGoal: 'Cesser de menacer Alison et Diana.',
+    denialPattern: 'Présente les ordres reçus comme une obligation.',
+    relationships: 'John Kramer ; Lawrence, Alison et Diana Gordon.',
+    canonStatus: 'canon',
+    notes: 'Retient la famille Gordon. Sa cassette révèle la contrainte exercée par Kramer dans Saw (2004).',
+    createdAt: '2026-12-14T00:00:00.000Z',
+    updatedAt: '2026-12-14T00:00:00.000Z'
+  },
+  {
+    id: 'canon-david-tapp',
+    name: 'David Tapp',
+    role: 'Inspecteur, puis enquêteur isolé',
+    archetype: 'L’enquêteur obsédé',
+    timelinePeriod: 'saw-i',
+    moralFlaw: 'Poursuit ses soupçons envers Gordon sans parvenir à les remettre en cause.',
+    symbolicFear: 'Échouer après la perte de son partenaire.',
+    redemptionGoal: 'Protéger la famille Gordon.',
+    denialPattern: 'Reste convaincu de la culpabilité de Gordon.',
+    relationships: 'Steven Sing, partenaire ; Adam, photographe engagé pour suivre Gordon.',
+    canonStatus: 'canon',
+    notes: 'Enquête sur Jigsaw avec Sing. Après leur intervention à l’atelier, il poursuit l’affaire seul dans Saw (2004).',
+    createdAt: '2026-12-14T00:00:00.000Z',
+    updatedAt: '2026-12-14T00:00:00.000Z'
+  },
+  {
+    id: 'canon-steven-sing',
+    name: 'Steven Sing',
+    role: 'Inspecteur, partenaire de David Tapp',
+    archetype: 'L’enquêteur qui intervient',
+    timelinePeriod: 'saw-i',
+    moralFlaw: 'Aucune faute personnelle établie dans le film.',
+    symbolicFear: 'Non explicitée.',
+    redemptionGoal: 'Secourir Jeff lors de l’intervention.',
+    denialPattern: 'Non explicité.',
+    relationships: 'David Tapp, partenaire ; Jeff, victime secourue à l’atelier.',
+    canonStatus: 'canon',
+    notes: 'Intervient à l’atelier avec Tapp, puis poursuit Jigsaw dans le couloir de Saw (2004).',
+    createdAt: '2026-12-14T00:00:00.000Z',
+    updatedAt: '2026-12-14T00:00:00.000Z'
+  },
+];
+
 export const PRELOADED_CHARACTERS: CharacterProfile[] = [
   {
     id: 'char-victor-hale',
@@ -217,6 +273,7 @@ export const PRELOADED_CHARACTERS: CharacterProfile[] = [
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString()
   },
+  ...SAW_I_SUPPORTING_CHARACTERS,
   {
     id: 'canon-daniel-rigg',
     name: 'SWAT Commander',

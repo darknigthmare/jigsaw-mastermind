@@ -7,7 +7,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import * as db from '../services/db';
 import { AppProvider, useApp } from '../context/AppContext';
 import { TheatreMode } from '../views/TheatreMode';
-import { PRELOADED_CAMPAIGNS, PRELOADED_TESTS } from '../services/preloadedData';
+import { PRELOADED_CAMPAIGNS, PRELOADED_TESTS, SAW_I_SUPPORTING_CHARACTERS, SAW_I_SUPPORTING_CONTENT_ID } from '../services/preloadedData';
 import { DERNIER_RELAIS_CAMPAIGN, DERNIER_RELAIS_CHARACTERS, DERNIER_RELAIS_CONTENT_ID, DERNIER_RELAIS_TESTS, getDernierRelaisEnding } from '../services/dernierRelaisData';
 import { UNE_DE_MINUIT_CAMPAIGN, UNE_DE_MINUIT_CHARACTERS, UNE_DE_MINUIT_CONTENT_ID, UNE_DE_MINUIT_TESTS } from '../services/laUneDeMinuitData';
 import { ROSTER_CAMPAIGN, ROSTER_CHARACTERS, ROSTER_CONTENT_ID, ROSTER_TESTS } from '../services/rosterData';
@@ -48,10 +48,10 @@ describe('Le Dernier Relais: additive delivery', () => {
     expect(result.current.campaigns[0]).toEqual(oldCampaign);
     expect(result.current.tests[0]).toEqual(oldTest);
     expect(result.current.tests).toHaveLength(17);
-    expect(result.current.characters).toEqual([...DERNIER_RELAIS_CHARACTERS, ...UNE_DE_MINUIT_CHARACTERS, ...ROSTER_CHARACTERS]);
+    expect(result.current.characters).toEqual([...DERNIER_RELAIS_CHARACTERS, ...UNE_DE_MINUIT_CHARACTERS, ...ROSTER_CHARACTERS, ...SAW_I_SUPPORTING_CHARACTERS]);
     expect(db.getCampaigns()).toHaveLength(4);
     expect(db.getTests()).toHaveLength(17);
-    expect(JSON.parse(localStorage.getItem(db.CONTENT_INSTALLATIONS_KEY)!)).toEqual([DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, ROSTER_CONTENT_ID]);
+    expect(JSON.parse(localStorage.getItem(db.CONTENT_INSTALLATIONS_KEY)!)).toEqual([DERNIER_RELAIS_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID, ROSTER_CONTENT_ID, SAW_I_SUPPORTING_CONTENT_ID]);
   });
 
   it('does not confuse freshly filled missing lists with a pack installed in an old partial library', () => {
