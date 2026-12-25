@@ -1,5 +1,7 @@
 # JIGSAW MASTERMIND — Station FPS & Théâtre d’enquête
 
+> **Reprise visuelle · 14 décembre 2026 :** 69 PNG sont raccordés à six scènes de Saw I–II, dix-neuf collections et sept dossiers canoniques. Le lot 04 ajoute huit images : téléphone V60 fermé et pièces extérieures, bracelet/cadenas/chaîne de Gordon, couvercle des toilettes et réservoir ouvert. Dans la salle de bains, **Explorer le décor** ouvre la reconstitution avec cinq repères visibles et trois objets hors champ ; chaque point mène au sprite correspondant et revient au même contrôle. Les 16 visuels du lot 03 sont conservés dans la même PR #6. [Bilan du lot 04](docs/ASSET_LOT04_2026-12-14.md) · [Lot 03](docs/ASSET_LOT03_2026-12-14.md) · [Lot 02](docs/ASSET_LOT02_2026-12-14.md) · [Lot 01](docs/ASSET_LOT01_2026-12-14.md) · [Inventaire film par film](docs/ASSET_BACKLOG_FILMS.md) · [Références visuelles](docs/ASSET_REFERENCE_REGISTER.md). Les images restent en contrôle de fidélité ; parties reconstruites, vues manquantes et absence de rig sont documentées.
+
 > [!IMPORTANT]
 > **État actuel (v2.0, build `86280ba`) :** deux piliers livrés — la **Station de contrôle** en FPS et le **Théâtre** d’enquête et de décisions. L’**Architecte**, la **Régie** et la **Victime** sont une **extension de conception non livrée**. Voir [la bible du jeu](docs/BIBLE_DU_JEU.md) et le [registre des références](docs/REFERENCES_FRANCHISE.md).
 

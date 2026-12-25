@@ -7,7 +7,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import * as db from '../services/db';
 import { AppProvider, useApp } from '../context/AppContext';
 import { TheatreMode } from '../views/TheatreMode';
-import { PRELOADED_CAMPAIGNS } from '../services/preloadedData';
+import { PRELOADED_CAMPAIGNS, SAW_I_SUPPORTING_CONTENT_ID } from '../services/preloadedData';
 import { DERNIER_RELAIS_CAMPAIGN, DERNIER_RELAIS_CONTENT_ID, DERNIER_RELAIS_TESTS } from '../services/dernierRelaisData';
 import {
   UNE_DE_MINUIT_CAMPAIGN, UNE_DE_MINUIT_CHARACTERS, UNE_DE_MINUIT_CONTENT_ID, UNE_DE_MINUIT_TESTS, getUneDeMinuitEnding,
@@ -47,7 +47,7 @@ afterEach(() => { cleanup(); vi.useRealTimers(); vi.restoreAllMocks(); localStor
 
 describe('La Une de minuit: additive delivery', () => {
   it('adds the campaign, its dossiers and its chapters to an existing library once', () => {
-    localStorage.setItem(db.CONTENT_INSTALLATIONS_KEY, JSON.stringify([DERNIER_RELAIS_CONTENT_ID, ROSTER_CONTENT_ID]));
+    localStorage.setItem(db.CONTENT_INSTALLATIONS_KEY, JSON.stringify([DERNIER_RELAIS_CONTENT_ID, ROSTER_CONTENT_ID, SAW_I_SUPPORTING_CONTENT_ID]));
     db.saveCampaigns([PRELOADED_CAMPAIGNS[0]]);
     db.saveCharacters([]);
     db.saveTests([DERNIER_RELAIS_TESTS[0]]);
@@ -61,7 +61,7 @@ describe('La Une de minuit: additive delivery', () => {
     expect(db.getTests()).toEqual([DERNIER_RELAIS_TESTS[0], ...UNE_DE_MINUIT_TESTS]);
     expect(db.getCharacters()).toEqual(UNE_DE_MINUIT_CHARACTERS);
     expect(JSON.parse(localStorage.getItem(db.CONTENT_INSTALLATIONS_KEY)!))
-      .toEqual([DERNIER_RELAIS_CONTENT_ID, ROSTER_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID]);
+      .toEqual([DERNIER_RELAIS_CONTENT_ID, ROSTER_CONTENT_ID, SAW_I_SUPPORTING_CONTENT_ID, UNE_DE_MINUIT_CONTENT_ID]);
 
     db.saveCampaigns([{ ...UNE_DE_MINUIT_CAMPAIGN, title: 'Ma une réécrite' }]);
     db.initializeDB();

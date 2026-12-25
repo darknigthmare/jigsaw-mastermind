@@ -612,11 +612,11 @@ export const TheatreMode: React.FC = () => {
 
                       {puzzleControl.kind === 'gears' && (
                         <div className="flex flex-col gap-3">
-                          {/* Gears rotation alignment rendering */}
+                          {/* Rotated gear art may extend over controls; only the buttons handle input. */}
                           <div className="flex justify-center items-center gap-6 my-2 select-none">
                             <div className="flex flex-col items-center gap-2">
                               <span className="text-[8px] text-c4cdc4/55 font-bold uppercase">LEFT DRIVE SHAFT</span>
-                              <svg width="90" height="90" viewBox="0 0 100 100" style={{ transform: `rotate(${gearLeftClicks * 45}deg)`, transition: 'transform 0.2s ease-out' }}>
+                              <svg width="90" height="90" viewBox="0 0 100 100" aria-hidden="true" focusable="false" style={{ pointerEvents: 'none', transform: `rotate(${gearLeftClicks * 45}deg)`, transition: 'transform 0.2s ease-out' }}>
                                 <circle cx="50" cy="50" r="30" fill="#1b1c1b" stroke="#39ff14" strokeWidth="2" />
                                 {/* Gear Teeth */}
                                 {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
@@ -649,7 +649,7 @@ export const TheatreMode: React.FC = () => {
 
                             <div className="flex flex-col items-center gap-2">
                               <span className="text-[8px] text-c4cdc4/55 font-bold uppercase">RIGHT DRIVE SHAFT</span>
-                              <svg width="90" height="90" viewBox="0 0 100 100" style={{ transform: `rotate(${gearRightClicks * 60}deg)`, transition: 'transform 0.2s ease-out' }}>
+                              <svg width="90" height="90" viewBox="0 0 100 100" aria-hidden="true" focusable="false" style={{ pointerEvents: 'none', transform: `rotate(${gearRightClicks * 60}deg)`, transition: 'transform 0.2s ease-out' }}>
                                 <circle cx="50" cy="50" r="25" fill="#1b1c1b" stroke="#39ff14" strokeWidth="2" />
                                 {/* Gear Teeth */}
                                 {[0, 60, 120, 180, 240, 300].map((angle) => (

@@ -1,0 +1,1886 @@
+{
+  "testedAt": "2026-12-14T03:59:14.781542+00:00",
+  "browser": "Chromium 158.0.8127.0 / Playwright Python",
+  "assetCount": 45,
+  "sourceHashes": {
+    "docs/film-assets-manifest.json": "b4e3d78afe7fcee87d617dada2817b37e1608545b702a87a9c786f95e3c9431d",
+    "src/data/filmAssets.ts": "061c62f1171f5897fa5e3b02d4bc4560dedf10cc73fc7ecd924a8d4328f092d1",
+    "src/services/filmAssetInspection.ts": "984e8fb9aec64b7f81e0424fbde7a2f652d376dd77b38df24f02280d5118f906",
+    "src/components/common/TheatreScene.tsx": "7050e391699d2130dff745671fbfebc0040635c7f996544b161df4a2dc85b034",
+    "src/components/common/TheatreScene.css": "280ca7d7e4019de85d1038ab81bb0ce15d39d8d270fe527c05d5889737db3561",
+    "src/components/common/FilmAssetInspector.tsx": "4df2212eb085e5dc31b6b9542eb0aeb2acc39d1fbe45b1932bc8cf730384eeb1",
+    "src/components/common/FilmAssetInspector.css": "5e2823da68576c62bb1105f49cf4a905a940ad6b76a86a21c73d69564367212c",
+    "src/views/TheatreMode.tsx": "14a6997f8cfbacdb33bbdc8f4151854f9208368de4b833f0394382c70ce0ce81",
+    "src/views/Dossiers.tsx": "c8c34d6f68be0aadb17ae98ada8b6ba11b52e9654e8f19be69f8dabc77fce7e8",
+    "src/views/Dossiers.css": "2e1ba96841ea72bc02b55eec0494b94a6f4b9ae84ab5fe4769f966dd9c7d1ebb"
+  },
+  "runs": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "label": "desktop",
+      "assetIds": [
+        "death-mask-assembled",
+        "death-mask-harness",
+        "death-mask-hinge",
+        "death-mask-hinge-variant",
+        "death-mask-shell-left",
+        "death-mask-shell-right",
+        "death-mask-shoulder",
+        "death-mask-side-cap",
+        "drill-chair-collar",
+        "drill-chair-tip-left",
+        "drill-chair-tip-right",
+        "rbt-assembled",
+        "rbt-clock-face",
+        "rbt-gear",
+        "rbt-headband",
+        "rbt-hose",
+        "rbt-key",
+        "rbt-long-hand",
+        "rbt-lower-jaw",
+        "rbt-padding",
+        "rbt-padlock",
+        "rbt-rear-housing",
+        "rbt-short-hand",
+        "rbt-side-arm",
+        "rbt-spring",
+        "rbt-timer",
+        "rbt-upper-jaw",
+        "rbt-upright",
+        "saw-i-adam-portrait",
+        "saw-i-adam-seated",
+        "saw-i-amanda-portrait",
+        "saw-i-crt-monitor",
+        "saw-i-gordon-hacksaw",
+        "saw-i-gordon-portrait",
+        "saw-i-hacksaw-blade",
+        "saw-i-hacksaw-frame",
+        "saw-i-hacksaw-handle",
+        "saw-i-hacksaw-wingnut",
+        "saw-i-john-portrait",
+        "saw-i-play-me-microcassette",
+        "saw-i-recorder-cassette-door",
+        "saw-i-recorder-lanyard",
+        "saw-i-recorder-speaker-cover",
+        "saw-i-tape-recorder",
+        "saw-i-toilet"
+      ],
+      "checks": [
+        {
+          "label": "test-s1-bathroom-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--light",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-bathroom.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "complete": true,
+                "naturalWidth": 1199,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "03Façade du haut-parleur du magnétophone"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "saw-i-recorder-lanyard-clair",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--light",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-bathroom.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "complete": true,
+                "naturalWidth": 1199,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Clair"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "saw-i-recorder-lanyard-sombre",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--dark",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-bathroom.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "complete": true,
+                "naturalWidth": 1199,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Sombre"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "saw-i-recorder-speaker-cover-clair",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--light",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-bathroom.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "complete": true,
+                "naturalWidth": 1199,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Clair"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "saw-i-recorder-speaker-cover-sombre",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--dark",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-bathroom.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "complete": true,
+                "naturalWidth": 1199,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Sombre"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "test-s1-bear-trap-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--checker",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-apartment.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "01Amanda Young — portrait Saw I"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "test-s1-drill-chair-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--checker",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-workshop.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "01John Kramer — portrait Saw I"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "test-s2-death-mask-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 1440,
+                "clientWidth": 1440,
+                "left": 0,
+                "right": 1440
+              },
+              {
+                "className": "theatre-scene",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 80,
+                "right": 1360
+              },
+              {
+                "className": "film-assets",
+                "width": 1278,
+                "clientWidth": 1278,
+                "left": 81,
+                "right": 1359
+              },
+              {
+                "className": "film-assets__body",
+                "width": 1217,
+                "clientWidth": 1214,
+                "left": 113,
+                "right": 1327
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--checker",
+                "width": 943,
+                "clientWidth": 943,
+                "left": 114,
+                "right": 1057.203125
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-ii-entry.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-ii/death-mask-hinge-variant.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-ii/death-mask-hinge-variant.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "01Charnière — première variante"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-ii/death-mask-hinge-variant.png",
+                "width": 57.625,
+                "height": 57.625,
+                "frameWidth": 64,
+                "frameHeight": 64,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "dossier-saw-i-amanda-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 264
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 1184,
+                "clientWidth": 1184,
+                "left": 256,
+                "right": 1440
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": false
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        },
+        {
+          "label": "dossier-saw-i-john-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 264
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 1184,
+                "clientWidth": 1184,
+                "left": 256,
+                "right": 1440
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": false
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        },
+        {
+          "label": "dossier-saw-i-adam-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 1285
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 1184,
+                "clientWidth": 1184,
+                "left": 256,
+                "right": 1440
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        },
+        {
+          "label": "dossier-saw-i-gordon-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "document": {
+              "width": 1440,
+              "clientWidth": 1440,
+              "scrollY": 1135
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 1184,
+                "clientWidth": 1184,
+                "left": 256,
+                "right": 1440
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        }
+      ],
+      "assertions": [
+        "exact asset + group + role opened from room",
+        "focus moved to selected preview",
+        "background preserved between parts",
+        "first Escape collapsed enlarged preview",
+        "c/1/Space left simulation state unchanged",
+        "second Escape restored originating control",
+        "real bathroom→Amanda transition reset scene selection and background",
+        "4 dossier portraits rendered and decoded"
+      ],
+      "events": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "httpErrors": [],
+        "failedRequests": []
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "mobile",
+      "assetIds": [
+        "death-mask-assembled",
+        "death-mask-harness",
+        "death-mask-hinge",
+        "death-mask-hinge-variant",
+        "death-mask-shell-left",
+        "death-mask-shell-right",
+        "death-mask-shoulder",
+        "death-mask-side-cap",
+        "drill-chair-collar",
+        "drill-chair-tip-left",
+        "drill-chair-tip-right",
+        "rbt-assembled",
+        "rbt-clock-face",
+        "rbt-gear",
+        "rbt-headband",
+        "rbt-hose",
+        "rbt-key",
+        "rbt-long-hand",
+        "rbt-lower-jaw",
+        "rbt-padding",
+        "rbt-padlock",
+        "rbt-rear-housing",
+        "rbt-short-hand",
+        "rbt-side-arm",
+        "rbt-spring",
+        "rbt-timer",
+        "rbt-upper-jaw",
+        "rbt-upright",
+        "saw-i-adam-portrait",
+        "saw-i-adam-seated",
+        "saw-i-amanda-portrait",
+        "saw-i-crt-monitor",
+        "saw-i-gordon-hacksaw",
+        "saw-i-gordon-portrait",
+        "saw-i-hacksaw-blade",
+        "saw-i-hacksaw-frame",
+        "saw-i-hacksaw-handle",
+        "saw-i-hacksaw-wingnut",
+        "saw-i-john-portrait",
+        "saw-i-play-me-microcassette",
+        "saw-i-recorder-cassette-door",
+        "saw-i-recorder-lanyard",
+        "saw-i-recorder-speaker-cover",
+        "saw-i-tape-recorder",
+        "saw-i-toilet"
+      ],
+      "checks": [
+        {
+          "label": "test-s1-bathroom-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 390,
+                "clientWidth": 390,
+                "left": 0,
+                "right": 390
+              },
+              {
+                "className": "theatre-scene",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 12,
+                "right": 378
+              },
+              {
+                "className": "film-assets",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 13,
+                "right": 377
+              },
+              {
+                "className": "film-assets__body",
+                "width": 335,
+                "clientWidth": 332,
+                "left": 29,
+                "right": 361
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--light",
+                "width": 330,
+                "clientWidth": 330,
+                "left": 30,
+                "right": 360
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-bathroom.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "complete": true,
+                "naturalWidth": 1199,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "complete": true,
+                "naturalWidth": 1254,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "03Façade du haut-parleur du magnétophone"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-cassette-door.png",
+                "width": 49.625,
+                "height": 49.625,
+                "frameWidth": 56,
+                "frameHeight": 56,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-lanyard.png",
+                "width": 49.625,
+                "height": 49.625,
+                "frameWidth": 56,
+                "frameHeight": 56,
+                "fits": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-recorder-speaker-cover.png",
+                "width": 49.625,
+                "height": 49.625,
+                "frameWidth": 56,
+                "frameHeight": 56,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "test-s1-bear-trap-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 390,
+                "clientWidth": 390,
+                "left": 0,
+                "right": 390
+              },
+              {
+                "className": "theatre-scene",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 12,
+                "right": 378
+              },
+              {
+                "className": "film-assets",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 13,
+                "right": 377
+              },
+              {
+                "className": "film-assets__body",
+                "width": 335,
+                "clientWidth": 332,
+                "left": 29,
+                "right": 361
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--checker",
+                "width": 330,
+                "clientWidth": 330,
+                "left": 30,
+                "right": 360
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-apartment.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "01Amanda Young — portrait Saw I"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "width": 49.625,
+                "height": 49.625,
+                "frameWidth": 56,
+                "frameHeight": 56,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "test-s1-drill-chair-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 390,
+                "clientWidth": 390,
+                "left": 0,
+                "right": 390
+              },
+              {
+                "className": "theatre-scene",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 12,
+                "right": 378
+              },
+              {
+                "className": "film-assets",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 13,
+                "right": 377
+              },
+              {
+                "className": "film-assets__body",
+                "width": 335,
+                "clientWidth": 332,
+                "left": 29,
+                "right": 361
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--checker",
+                "width": 330,
+                "clientWidth": 330,
+                "left": 30,
+                "right": 360
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-i-workshop.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "01John Kramer — portrait Saw I"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "width": 49.625,
+                "height": 49.625,
+                "frameWidth": 56,
+                "frameHeight": 56,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "test-s2-death-mask-gallery",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 0
+            },
+            "containers": [
+              {
+                "className": "theatre-mode fixed inset-0 bg-[#0a100a] z-40 overflow-y-auto p-4 md:p-8 font-mono",
+                "width": 390,
+                "clientWidth": 390,
+                "left": 0,
+                "right": 390
+              },
+              {
+                "className": "theatre-scene",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 12,
+                "right": 378
+              },
+              {
+                "className": "film-assets",
+                "width": 364,
+                "clientWidth": 364,
+                "left": 13,
+                "right": 377
+              },
+              {
+                "className": "film-assets__body",
+                "width": 335,
+                "clientWidth": 332,
+                "left": 29,
+                "right": 361
+              },
+              {
+                "className": "film-assets__image-stage film-assets__image-stage--checker",
+                "width": 330,
+                "clientWidth": 330,
+                "left": 30,
+                "right": 360
+              }
+            ],
+            "images": [
+              {
+                "src": "/theatre/saw-ii-entry.jpg",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-ii/death-mask-hinge-variant.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-ii/death-mask-hinge-variant.png",
+                "complete": true,
+                "naturalWidth": 1024,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "01Charnière — première variante"
+            },
+            "thumbnails": [
+              {
+                "src": "/film-assets/saw-ii/death-mask-hinge-variant.png",
+                "width": 49.625,
+                "height": 49.625,
+                "frameWidth": 56,
+                "frameHeight": 56,
+                "fits": true
+              }
+            ]
+          }
+        },
+        {
+          "label": "dossier-saw-i-amanda-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 1629
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 334,
+                "clientWidth": 334,
+                "left": 56,
+                "right": 390
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": false
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        },
+        {
+          "label": "dossier-saw-i-john-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 1419
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 334,
+                "clientWidth": 334,
+                "left": 56,
+                "right": 390
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": false
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        },
+        {
+          "label": "dossier-saw-i-adam-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 4065
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 334,
+                "clientWidth": 334,
+                "left": 56,
+                "right": 390
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": true
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        },
+        {
+          "label": "dossier-saw-i-gordon-portrait",
+          "diagnostics": {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "document": {
+              "width": 390,
+              "clientWidth": 390,
+              "scrollY": 2712
+            },
+            "containers": [
+              {
+                "className": "flex-1 overflow-y-auto bg-black/30 p-6 relative",
+                "width": 334,
+                "clientWidth": 334,
+                "left": 56,
+                "right": 390
+              }
+            ],
+            "images": [
+              {
+                "src": "/film-assets/saw-i/saw-i-john-portrait.png",
+                "complete": true,
+                "naturalWidth": 1436,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-amanda-portrait.png",
+                "complete": true,
+                "naturalWidth": 1312,
+                "visible": false
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-gordon-portrait.png",
+                "complete": true,
+                "naturalWidth": 1372,
+                "visible": true
+              },
+              {
+                "src": "/film-assets/saw-i/saw-i-adam-portrait.png",
+                "complete": true,
+                "naturalWidth": 1303,
+                "visible": false
+              }
+            ],
+            "focused": {
+              "tag": "BUTTON",
+              "id": "",
+              "text": "Dossiers Sujets"
+            },
+            "thumbnails": []
+          }
+        }
+      ],
+      "assertions": [
+        "exact asset + group + role opened from room",
+        "focus moved to selected preview",
+        "background preserved between parts",
+        "first Escape collapsed enlarged preview",
+        "c/1/Space left simulation state unchanged",
+        "second Escape restored originating control",
+        "real bathroom→Amanda transition reset scene selection and background",
+        "4 dossier portraits rendered and decoded"
+      ],
+      "events": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "httpErrors": [],
+        "failedRequests": []
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "saw-i-recorder-lanyard-clair-desktop.png",
+      "caption": "Dragonne du magnétophone sur fond clair, contrôle de contour sans certification artistique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "saw-i-recorder-lanyard-sombre-desktop.png",
+      "caption": "Dragonne du magnétophone sur fond sombre, contrôle de contour sans certification artistique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "saw-i-recorder-speaker-cover-clair-desktop.png",
+      "caption": "Façade du haut-parleur du magnétophone sur fond clair, contrôle de contour sans certification artistique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "saw-i-tape-recorder-desktop.png",
+      "caption": "Magnétophone RN-305 — vue complète ouvert depuis le point de la scène, fond sombre.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "saw-i-rbt-parts-desktop.png",
+      "caption": "Minuteur autonome et sélection des seize pièces du masque de Saw I.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "saw-i-gordon-portrait-desktop.png",
+      "caption": "Portrait raccordé à son dossier canonique : Lawrence Gordon — portrait, chemise bleue.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "saw-i-toilet-mobile.png",
+      "caption": "Toilettes de la salle de bains ouvert depuis le point de la scène, fond sombre.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "saw-ii-coque-mobile.png",
+      "caption": "Coque gauche indépendante du masque Saw II, ouverte depuis le registre, fond clair.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "saw-i-adam-portrait-mobile.png",
+      "caption": "Portrait raccordé à son dossier canonique : Adam Stanheight — portrait, surchemise rayée.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "allAssetsRendered": true,
+  "visualLimits": [
+    "La recette contrôle le raccordement, le décodage et la navigation, sans certifier la fidélité au film ni des contours artistiquement parfaits.",
+    "Adam en pose assise conserve le PNG initial ; la retouche de sa frange n’a pas été concluante et la note du manifeste conserve cette limite."
+  ],
+  "regressionsChecked": [
+    "Les miniatures hautes, dont la dragonne, restent dans leur cadre après la correction des dimensions minimales de grille.",
+    "Les engrenages décoratifs ne bloquent plus les boutons de rotation ; cinq clics réels successifs atteignent le total attendu de 15."
+  ]
+}
